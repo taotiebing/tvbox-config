@@ -154,6 +154,41 @@
       "filterable": 1
     },
     {
+      "name": "天涯备用",
+      "type": 1,
+      "api": "https://tyyszyapi.com/api.php/provide/vod/"
+    },
+    {
+      "name": "如意资源",
+      "type": 1,
+      "api": "https://bycj.rytvapi.com/api.php/provide/vod/"
+    },
+    {
+      "name": "无尽资源",
+      "type": 1,
+      "api": "https://api.wujinapi.me/api.php/provide/vod/"
+    },
+    {
+      "name": "速博资源",
+      "type": 1,
+      "api": "https://subocj.com/api.php/provide/vod/"
+    },
+    {
+      "name": "量子资源",
+      "type": 1,
+      "api": "https://lzzyapi.com/api.php/provide/vod/"
+    },
+    {
+      "name": "360官源",
+      "type": 1,
+      "api": "https://360zyzz.com/api.php/provide/vod/"
+    },
+    {
+      "name": "茅台资源",
+      "type": 1,
+      "api": "https://caiji.maotaizy.cc/api.php/provide/vod/"
+    },
+    {
       "name": "建安资源",
       "type": 1,
       "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod"
