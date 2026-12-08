@@ -159,7 +159,8 @@
       "api": "https://tyyszyapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1
+      "filterable": 1,
+      "key": "tyyszyapicom18"
     },
     {
       "name": "如意资源",
@@ -167,7 +168,8 @@
       "api": "https://bycj.rytvapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1
+      "filterable": 1,
+      "key": "bycjrytvapicom19"
     },
     {
       "name": "无尽资源",
@@ -175,7 +177,8 @@
       "api": "https://api.wujinapi.me/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1
+      "filterable": 1,
+      "key": "apiwujinapime20"
     },
     {
       "name": "速博资源",
@@ -183,7 +186,8 @@
       "api": "https://subocj.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1
+      "filterable": 1,
+      "key": "subocjcom21"
     },
     {
       "name": "量子资源",
@@ -191,7 +195,8 @@
       "api": "https://lzzyapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1
+      "filterable": 1,
+      "key": "lzzyapicom22"
     },
     {
       "name": "360官源",
@@ -199,7 +204,8 @@
       "api": "https://360zyzz.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1
+      "filterable": 1,
+      "key": "360zyzzcom23"
     },
     {
       "name": "茅台资源",
@@ -207,7 +213,8 @@
       "api": "https://caiji.maotaizy.cc/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1
+      "filterable": 1,
+      "key": "caijimaotaizycc24"
     },
     {
       "name": "建安资源",
@@ -215,7 +222,8 @@
       "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1
+      "filterable": 1,
+      "key": "154219117232998125"
     }
   ],
   "lives": [],
