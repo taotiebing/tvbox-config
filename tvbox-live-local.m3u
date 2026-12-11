@@ -1,0 +1,2309 @@
+#EXTM3U
+#EXTINF:-1 group-title="01 央视",CCTV1 [01]
+https://cc.123.rr.kg/163189/cctv1
+#EXTINF:-1 group-title="01 央视",CCTV1 [02]
+https://cdn6.cc.cd/163189/cctv1
+#EXTINF:-1 group-title="01 央视",CCTV1 [03]
+http://bobohome.ignorelist.com:20247/migu?id=608807420
+#EXTINF:-1 group-title="01 央视",CCTV1 [04]
+http://xch819.cn:7788/608807420
+#EXTINF:-1 group-title="01 央视",CCTV1 [05]
+http://mg.cttv.vip/608807420
+#EXTINF:-1 group-title="01 央视",CCTV1 [06]
+http://175.24.134.198:1234/608807420
+#EXTINF:-1 group-title="01 央视",CCTV1 [07]
+https://my9.ltd/tv/migu/?pid=608807420
+#EXTINF:-1 group-title="01 央视",CCTV1 [08]
+http://38.75.136.137:98/gslb/dsdqpub/cctv1hd.m3u8?auth=testpub
+#EXTINF:-1 group-title="01 央视",CCTV1 [09]
+http://38.75.136.137:98/gslb/dsdqbv/cctv1hd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV1 [10]
+http://38.75.136.137:98/gslb/dsdqca/cctv1hd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV1 [11]
+http://120.76.248.139/live/bfgd/4200000484.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV1 [12]
+http://120.76.248.139/live/bfgd/4200000488.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV1 [13]
+http://120.76.248.139/live/bfgd/4200000489.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV1 [14]
+http://120.76.248.139/live/bfgd/4200000201.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV1 [15]
+http://107.150.60.122/live/cctv1hd.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV1 [16]
+http://192.151.150.154/live/cctv1hd.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV1 [17]
+http://198.204.228.26/live/cctv1hd.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV1 [18]
+http://173.208.212.130:8181/720p/cctv1.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV1 [19]
+http://173.208.212.130:8181/1080p/cctv1.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV2 [01]
+http://bobohome.ignorelist.com:20247/migu?id=631780532
+#EXTINF:-1 group-title="01 央视",CCTV2 [02]
+http://xch819.cn:7788/631780532
+#EXTINF:-1 group-title="01 央视",CCTV2 [03]
+http://mg.cttv.vip/631780532
+#EXTINF:-1 group-title="01 央视",CCTV2 [04]
+http://175.24.134.198:1234/631780532
+#EXTINF:-1 group-title="01 央视",CCTV2 [05]
+https://my9.ltd/tv/migu/?pid=631780532
+#EXTINF:-1 group-title="01 央视",CCTV2 [06]
+http://38.75.136.137:98/gslb/dsdqpub/cctv2hd.m3u8?auth=testpub
+#EXTINF:-1 group-title="01 央视",CCTV2 [07]
+http://38.75.136.137:98/gslb/dsdqbv/cctv2hd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV2 [08]
+http://38.75.136.137:98/gslb/dsdqca/cctv2hd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV2 [09]
+http://38.75.136.137:98/gslb/dsdqca/gzwshd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV2 [10]
+http://120.76.248.139/live/bfgd/4200000061.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV2 [11]
+http://107.150.60.122/live/cctv2hd.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV2 [12]
+http://192.151.150.154/live/cctv2hd.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV2 [13]
+http://198.204.228.26/live/cctv2hd.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV2 [14]
+http://173.208.212.130:8181/720p/cctv2.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV2 [15]
+http://173.208.212.130:8181/1080p/cctv2.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV2 [16]
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV2 [17]
+http://111.29.9.33:6610/000000001000/1000000001000012442/index.m3u8?channel-id=bestzb&Contentid=1000000001000012442&livemode=1&stbId=3
+#EXTINF:-1 group-title="01 央视",CCTV2 [18]
+http://120.87.19.109:80/PLTV/88888973/224/3221225738/10000100000000060000000000334543_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3x9ZwJZK5v8A25s5ynmqdLpAWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="01 央视",CCTV2 [19]
+http://120.87.19.109:80/PLTV/88888973/224/3221225767/10000100000000060000000000337109_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xIXcYUKna/4PdvsWWzE38fAWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="01 央视",CCTV3 [01]
+http://bobohome.ignorelist.com:20247/migu?id=624878271
+#EXTINF:-1 group-title="01 央视",CCTV3 [02]
+http://xch819.cn:7788/624878271
+#EXTINF:-1 group-title="01 央视",CCTV3 [03]
+http://mg.cttv.vip/624878271
+#EXTINF:-1 group-title="01 央视",CCTV3 [04]
+http://175.24.134.198:1234/624878271
+#EXTINF:-1 group-title="01 央视",CCTV3 [05]
+https://my9.ltd/tv/migu/?pid=624878271
+#EXTINF:-1 group-title="01 央视",CCTV3 [06]
+http://38.75.136.137:98/gslb/dsdqpub/cctv3hd.m3u8?auth=testpub
+#EXTINF:-1 group-title="01 央视",CCTV3 [07]
+http://38.75.136.137:98/gslb/dsdqbv/cctv3hd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV3 [08]
+http://38.75.136.137:98/gslb/dsdqca/cctv3hd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV3 [09]
+http://38.75.136.137:98/gslb/dsdqca/scwshd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV3 [10]
+http://120.76.248.139/live/bfgd/4200000062.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV3 [11]
+http://107.150.60.122/live/cctv3hd.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV3 [12]
+http://192.151.150.154/live/cctv3hd.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV3 [13]
+http://198.204.228.26/live/cctv3hd.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV3 [14]
+http://173.208.212.130:8181/720p/cctv3.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV3 [15]
+http://173.208.212.130:8181/1080p/cctv3.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV3 [16]
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV3 [17]
+http://111.29.9.33:6610/000000001000/1000000001000011218/index.m3u8?channel-id=bestzb&Contentid=1000000001000011218&livemode=1&stbId=3
+#EXTINF:-1 group-title="01 央视",CCTV3 [18]
+http://120.87.19.109:80/PLTV/88888973/224/3221225814/10000100000000060000000000388928_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xHSB4VtQtUn/eDSJtRBzPKgWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="01 央视",CCTV3 [19]
+http://120.87.19.109:80/PLTV/88888973/224/3221226350/10000100000000060000000001464865_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xwpiwOpXKbvjTVJ07NBgH7AWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="01 央视",CCTV4 [01]
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476884.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV4 [02]
+http://162.212.178.70:4642/bysid/1,239.106.0.1:49152
+#EXTINF:-1 group-title="01 央视",CCTV4 [03]
+http://162.212.178.70:4642/bysid/882,239.106.3.114:49152
+#EXTINF:-1 group-title="01 央视",CCTV4 [04]
+http://162.212.178.69:4542/bysid/1,236.5.0.1:49152
+#EXTINF:-1 group-title="01 央视",CCTV4 [05]
+http://162.212.178.69:4542/bysid/882,236.5.3.114:49152
+#EXTINF:-1 group-title="01 央视",CCTV4 [06]
+http://at0sat.tulix.tv:4542/bysid/1,236.5.0.1:49152
+#EXTINF:-1 group-title="01 央视",CCTV4 [07]
+http://at0sat.tulix.tv:4542/bysid/882,236.5.3.114:49152
+#EXTINF:-1 group-title="01 央视",CCTV4 [08]
+http://bobohome.ignorelist.com:20247/migu?id=631780421
+#EXTINF:-1 group-title="01 央视",CCTV4 [09]
+http://bobohome.ignorelist.com:20247/migu?id=608807419
+#EXTINF:-1 group-title="01 央视",CCTV4 [10]
+http://bobohome.ignorelist.com:20247/migu?id=608807416
+#EXTINF:-1 group-title="01 央视",CCTV4 [11]
+http://xch819.cn:7788/631780421
+#EXTINF:-1 group-title="01 央视",CCTV4 [12]
+http://xch819.cn:7788/608807419
+#EXTINF:-1 group-title="01 央视",CCTV4 [13]
+http://xch819.cn:7788/608807416
+#EXTINF:-1 group-title="01 央视",CCTV4 [14]
+http://mg.cttv.vip/631780421
+#EXTINF:-1 group-title="01 央视",CCTV4 [15]
+http://mg.cttv.vip/608807419
+#EXTINF:-1 group-title="01 央视",CCTV4 [16]
+http://mg.cttv.vip/608807416
+#EXTINF:-1 group-title="01 央视",CCTV4 [17]
+http://175.24.134.198:1234/631780421
+#EXTINF:-1 group-title="01 央视",CCTV4 [18]
+http://175.24.134.198:1234/608807419
+#EXTINF:-1 group-title="01 央视",CCTV5 [01]
+http://bobohome.ignorelist.com:20247/migu?id=641886683
+#EXTINF:-1 group-title="01 央视",CCTV5 [02]
+http://xch819.cn:7788/641886683
+#EXTINF:-1 group-title="01 央视",CCTV5 [03]
+http://mg.cttv.vip/641886683
+#EXTINF:-1 group-title="01 央视",CCTV5 [04]
+http://175.24.134.198:1234/641886683
+#EXTINF:-1 group-title="01 央视",CCTV5 [05]
+https://my9.ltd/tv/migu/?pid=641886683
+#EXTINF:-1 group-title="01 央视",CCTV5 [06]
+http://38.75.136.137:98/gslb/dsdqpub/cctv5hd.m3u8?auth=testpub
+#EXTINF:-1 group-title="01 央视",CCTV5 [07]
+http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub
+#EXTINF:-1 group-title="01 央视",CCTV5 [08]
+http://38.75.136.137:98/gslb/dsdqbv/cctv5hd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV5 [09]
+http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV5 [10]
+http://38.75.136.137:98/gslb/dsdqca/cctv5hd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV5 [11]
+http://38.75.136.137:98/gslb/dsdqca/jlwshd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV5 [12]
+http://38.75.136.137:98/gslb/dsdqca/xjwshd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV5 [13]
+http://120.76.248.139/live/bfgd/4200000064.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV5 [14]
+http://120.76.248.139/live/bfgd/4200000246.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV5 [15]
+http://107.150.60.122/live/cctv5hd.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV5 [16]
+http://107.150.60.122/live/cctv5p.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV5 [17]
+http://192.151.150.154/live/cctv5hd.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV5 [18]
+http://192.151.150.154/live/cctv5p.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV5+ [01]
+http://bobohome.ignorelist.com:20247/migu?id=641886773
+#EXTINF:-1 group-title="01 央视",CCTV5+ [02]
+http://xch819.cn:7788/641886773
+#EXTINF:-1 group-title="01 央视",CCTV5+ [03]
+http://mg.cttv.vip/641886773
+#EXTINF:-1 group-title="01 央视",CCTV5+ [04]
+http://175.24.134.198:1234/641886773
+#EXTINF:-1 group-title="01 央视",CCTV5+ [05]
+https://my9.ltd/tv/migu/?pid=641886773
+#EXTINF:-1 group-title="01 央视",CCTV5+ [06]
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5PLUS-HQ/G_CCTV-5PLUS-HQ.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV5+ [07]
+http://111.29.9.33:6610/000000001000/1000000001000020505/index.m3u8?channel-id=bestzb&Contentid=1000000001000020505&livemode=1&stbId=3
+#EXTINF:-1 group-title="01 央视",CCTV5+ [08]
+http://120.87.19.109:80/PLTV/88888973/224/3221225705/10000100000000060000000000334542_0.smil/01.m3u8?fmt=ts2hls,744,01.m3u8&accountinfo=qL9TLkIYsZmx/OPSOG6mNAvyKOCScAe4hrX9Vo6puxGXw3qZ5Pmje9vqMpXjLeht0QDDT6IKU9j92Y9VVzXnz1yKE+1kYZFvmxPE4nzwhgPZiAWXB3ChbgmJ6Zgz9HlE:20200814173311,END&GuardEncType=8601
+#EXTINF:-1 group-title="01 央视",CCTV5+ [09]
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226711/1.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV5+ [10]
+https://iptv.raind.fun/641886773
+#EXTINF:-1 group-title="01 央视",CCTV5+ [11]
+https://iptv.raind.fun/relay/ysp-cctv5p.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV5+ [12]
+http://8.137.121.66:20241/641886773
+#EXTINF:-1 group-title="01 央视",CCTV5+ [13]
+http://mg.cttv.vip/migu.php?pid=641886773
+#EXTINF:-1 group-title="01 央视",CCTV5+ [14]
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476888.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV5+ [15]
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=ystenlive&Contentid=1000000001000018504&livemode=1&stbId=yu&mode=1&
+#EXTINF:-1 group-title="01 央视",CCTV5+ [16]
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=ystenlive&Contentid=1000000001000020505&livemode=1&stbId=yu&mode=1&
+#EXTINF:-1 group-title="01 央视",CCTV5+ [17]
+http://223.112.114.228:50080/newlive/live/hls/180/live.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV5+ [18]
+http://bobohome.ignorelist.com:20247/migu?id=641886773.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV5+ [19]
+http://173.208.234.146/live/cctv5p.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV5+ [20]
+http://[2409:8087:5e00:24::10]:6060/200000001898/460000089800010202/
+#EXTINF:-1 group-title="01 央视",CCTV6 [01]
+http://bobohome.ignorelist.com:20247/migu?id=624878396
+#EXTINF:-1 group-title="01 央视",CCTV6 [02]
+http://xch819.cn:7788/624878396
+#EXTINF:-1 group-title="01 央视",CCTV6 [03]
+http://mg.cttv.vip/624878396
+#EXTINF:-1 group-title="01 央视",CCTV6 [04]
+http://175.24.134.198:1234/624878396
+#EXTINF:-1 group-title="01 央视",CCTV6 [05]
+https://my9.ltd/tv/migu/?pid=624878396
+#EXTINF:-1 group-title="01 央视",CCTV6 [06]
+http://38.75.136.137:98/gslb/dsdqpub/cctv6hd.m3u8?auth=testpub
+#EXTINF:-1 group-title="01 央视",CCTV6 [07]
+http://38.75.136.137:98/gslb/dsdqbv/cctv6hd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV6 [08]
+http://38.75.136.137:98/gslb/dsdqca/cctv6hd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV6 [09]
+http://38.75.136.137:98/gslb/dsdqca/hinwshd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV6 [10]
+http://120.76.248.139/live/bfgd/4200000065.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV6 [11]
+http://107.150.60.122/live/cctv6hd.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV6 [12]
+http://192.151.150.154/live/cctv6hd.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV6 [13]
+http://198.204.228.26/live/cctv6hd.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV6 [14]
+http://173.208.212.130:8181/720p/cctv6.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV6 [15]
+http://173.208.212.130:8181/1080p/cctv6.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV6 [16]
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV6 [17]
+http://111.29.9.33:6610/000000001000/1000000001000016466/index.m3u8?channel-id=bestzb&Contentid=1000000001000016466&livemode=1&stbId=3
+#EXTINF:-1 group-title="01 央视",CCTV6 [18]
+http://120.87.19.109:80/PLTV/88888973/224/3221225816/10000100000000060000000000389199_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3x7fns75KtB6joQYTb6wLzEAWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="01 央视",CCTV6 [19]
+http://120.87.19.109:80/PLTV/88888973/224/3221226351/10000100000000060000000001464856_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xKT8DjB8gseXO5scEN1QFTwWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="01 央视",CCTV7 [01]
+http://bobohome.ignorelist.com:20247/migu?id=673168121
+#EXTINF:-1 group-title="01 央视",CCTV7 [02]
+http://xch819.cn:7788/673168121
+#EXTINF:-1 group-title="01 央视",CCTV7 [03]
+http://mg.cttv.vip/673168121
+#EXTINF:-1 group-title="01 央视",CCTV7 [04]
+http://175.24.134.198:1234/673168121
+#EXTINF:-1 group-title="01 央视",CCTV7 [05]
+https://my9.ltd/tv/migu/?pid=673168121
+#EXTINF:-1 group-title="01 央视",CCTV7 [06]
+http://38.75.136.137:98/gslb/dsdqpub/cctv7hd.m3u8?auth=testpub
+#EXTINF:-1 group-title="01 央视",CCTV7 [07]
+http://38.75.136.137:98/gslb/dsdqbv/cctv7hd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV7 [08]
+http://38.75.136.137:98/gslb/dsdqca/cctv7hd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV7 [09]
+http://38.75.136.137:98/gslb/dsdqca/sswshd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV7 [10]
+http://120.76.248.139/live/bfgd/4200000127.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV7 [11]
+http://107.150.60.122/live/cctv7hd.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV7 [12]
+http://192.151.150.154/live/cctv7hd.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV7 [13]
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV7 [14]
+http://111.29.9.33:6610/000000001000/1000000001000017218/index.m3u8?channel-id=bestzb&Contentid=1000000001000017218&livemode=1&stbId=3
+#EXTINF:-1 group-title="01 央视",CCTV7 [15]
+http://120.87.19.109:80/PLTV/88888973/224/3221225741/10000100000000060000000000334547_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xAe5XcLotFJGdYOwP2bdmzgWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="01 央视",CCTV7 [16]
+http://120.87.19.109:80/PLTV/88888973/224/3221225749/10000100000000060000000000334584_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xDrZ/gp+g47FIgcWZJ4gqiQWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="01 央视",CCTV7 [17]
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226721/1.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV7 [18]
+http://k.061899.xyz/k.php?id=cctv7
+#EXTINF:-1 group-title="01 央视",CCTV7 [19]
+https://iptv.raind.fun/673168121
+#EXTINF:-1 group-title="01 央视",CCTV8 [01]
+http://bobohome.ignorelist.com:20247/migu?id=624878356
+#EXTINF:-1 group-title="01 央视",CCTV8 [02]
+http://xch819.cn:7788/624878356
+#EXTINF:-1 group-title="01 央视",CCTV8 [03]
+http://mg.cttv.vip/624878356
+#EXTINF:-1 group-title="01 央视",CCTV8 [04]
+http://175.24.134.198:1234/624878356
+#EXTINF:-1 group-title="01 央视",CCTV8 [05]
+https://my9.ltd/tv/migu/?pid=624878356
+#EXTINF:-1 group-title="01 央视",CCTV8 [06]
+http://38.75.136.137:98/gslb/dsdqpub/cctv8hd.m3u8?auth=testpub
+#EXTINF:-1 group-title="01 央视",CCTV8 [07]
+http://38.75.136.137:98/gslb/dsdqpub/cctv8k.m3u8?auth=testpub
+#EXTINF:-1 group-title="01 央视",CCTV8 [08]
+http://38.75.136.137:98/gslb/dsdqbv/cctv8hd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV8 [09]
+http://38.75.136.137:98/gslb/dsdqca/cctv8hd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV8 [10]
+http://38.75.136.137:98/gslb/dsdqca/gxwshd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV8 [11]
+http://120.76.248.139/live/bfgd/4200000066.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV8 [12]
+http://107.150.60.122/live/cctv8hd.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV8 [13]
+http://107.150.60.122/live/cctv8k.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV8 [14]
+http://192.151.150.154/live/cctv8hd.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV8 [15]
+http://192.151.150.154/live/cctv8k.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV8 [16]
+http://198.204.228.26/live/cctv8hd.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV8 [17]
+http://198.204.228.26/live/cctv8k.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV8 [18]
+http://173.208.212.130:8181/720p/cctv8.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV9 [01]
+http://bobohome.ignorelist.com:20247/migu?id=673168140
+#EXTINF:-1 group-title="01 央视",CCTV9 [02]
+http://xch819.cn:7788/673168140
+#EXTINF:-1 group-title="01 央视",CCTV9 [03]
+http://mg.cttv.vip/673168140
+#EXTINF:-1 group-title="01 央视",CCTV9 [04]
+http://175.24.134.198:1234/673168140
+#EXTINF:-1 group-title="01 央视",CCTV9 [05]
+https://my9.ltd/tv/migu/?pid=673168140
+#EXTINF:-1 group-title="01 央视",CCTV9 [06]
+http://38.75.136.137:98/gslb/dsdqpub/cctv9hd.m3u8?auth=testpub
+#EXTINF:-1 group-title="01 央视",CCTV9 [07]
+http://38.75.136.137:98/gslb/dsdqbv/cctv9hd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV9 [08]
+http://38.75.136.137:98/gslb/dsdqca/cctv9hd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV9 [09]
+http://38.75.136.137:98/gslb/dsdqca/sxwshd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV9 [10]
+http://38.75.136.137:98/gslb/dsdqca/nmgwshd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV9 [11]
+http://120.76.248.139/live/bfgd/4200000128.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV9 [12]
+http://107.150.60.122/live/cctv9hd.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV9 [13]
+http://192.151.150.154/live/cctv9hd.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV9 [14]
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV9 [15]
+http://111.29.9.33:6610/000000001000/1000000001000014583/index.m3u8?channel-id=bestzb&Contentid=1000000001000014583&livemode=1&stbId=3
+#EXTINF:-1 group-title="01 央视",CCTV9 [16]
+http://120.87.19.109:80/PLTV/88888973/224/3221225743/10000100000000060000000000334557_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3x9WVkFkVXyRjKIcbmwtEwWAWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="01 央视",CCTV9 [17]
+http://120.87.19.109:80/PLTV/88888973/224/3221225747/10000100000000060000000000334581_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xLuM3RvzVnFlVkiAuQ1GxMgWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="01 央视",CCTV9 [18]
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226657/1.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV9 [19]
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226651/1.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV10 [01]
+http://bobohome.ignorelist.com:20247/migu?id=624878405
+#EXTINF:-1 group-title="01 央视",CCTV10 [02]
+http://xch819.cn:7788/624878405
+#EXTINF:-1 group-title="01 央视",CCTV10 [03]
+http://mg.cttv.vip/624878405
+#EXTINF:-1 group-title="01 央视",CCTV10 [04]
+http://175.24.134.198:1234/624878405
+#EXTINF:-1 group-title="01 央视",CCTV10 [05]
+https://my9.ltd/tv/migu/?pid=624878405
+#EXTINF:-1 group-title="01 央视",CCTV10 [06]
+http://38.75.136.137:98/gslb/dsdqpub/cctv10hd.m3u8?auth=testpub
+#EXTINF:-1 group-title="01 央视",CCTV10 [07]
+http://38.75.136.137:98/gslb/dsdqbv/cctv10hd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV10 [08]
+http://38.75.136.137:98/gslb/dsdqca/cctv10hd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV10 [09]
+http://38.75.136.137:98/gslb/dsdqca/snwshd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV10 [10]
+http://38.75.136.137:98/gslb/dsdqca/nxwshd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV10 [11]
+http://120.76.248.139/live/bfgd/4200000129.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV10 [12]
+http://107.150.60.122/live/cctv10hd.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV10 [13]
+http://192.151.150.154/live/cctv10hd.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV10 [14]
+http://173.208.212.130:8181/1080p/cctv10.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV10 [15]
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV10 [16]
+http://111.29.9.33:6610/000000001000/1000000001000023734/index.m3u8?channel-id=bestzb&Contentid=1000000001000023734&livemode=1&stbId=3
+#EXTINF:-1 group-title="01 央视",CCTV10 [17]
+http://120.87.19.109:80/PLTV/88888973/224/3221225744/10000100000000060000000000334567_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xnRFU2uDQCxNzMLgK8qGycQWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="01 央视",CCTV10 [18]
+http://120.87.19.109:80/PLTV/88888973/224/3221225745/10000100000000060000000000334569_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3x1RUg2Dj4pCxjUlTrocKxBQWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="01 央视",CCTV10 [19]
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226708/1.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV11 [01]
+http://bobohome.ignorelist.com:20247/migu?id=667987558
+#EXTINF:-1 group-title="01 央视",CCTV11 [02]
+http://xch819.cn:7788/667987558
+#EXTINF:-1 group-title="01 央视",CCTV11 [03]
+http://mg.cttv.vip/667987558
+#EXTINF:-1 group-title="01 央视",CCTV11 [04]
+http://175.24.134.198:1234/667987558
+#EXTINF:-1 group-title="01 央视",CCTV11 [05]
+https://my9.ltd/tv/migu/?pid=667987558
+#EXTINF:-1 group-title="01 央视",CCTV11 [06]
+http://38.75.136.137:98/gslb/dsdqpub/cctv11hd.m3u8?auth=testpub
+#EXTINF:-1 group-title="01 央视",CCTV11 [07]
+http://38.75.136.137:98/gslb/dsdqbv/cctv11hd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV11 [08]
+http://38.75.136.137:98/gslb/dsdqca/cctv11hd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV11 [09]
+http://38.75.136.137:98/gslb/dsdqca/ahwshd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV11 [10]
+http://38.75.136.137:98/gslb/dsdqca/qhwshd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV11 [11]
+http://120.76.248.139/live/bfgd/4200000130.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV11 [12]
+http://107.150.60.122/live/cctv11hd.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV11 [13]
+http://192.151.150.154/live/cctv11hd.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV11 [14]
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV11 [15]
+http://111.29.9.33:6610/000000001000/1000000002000019789/index.m3u8?channel-id=bestzb&Contentid=1000000002000019789&livemode=1&stbId=3
+#EXTINF:-1 group-title="01 央视",CCTV11 [16]
+http://120.87.19.109:80/PLTV/88888973/224/3221225746/10000100000000060000000000334570_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3x3yTqeabFxCXkMpuSr13XEgWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="01 央视",CCTV11 [17]
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226714/1.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV11 [18]
+http://k.061899.xyz/k.php?id=cctv11
+#EXTINF:-1 group-title="01 央视",CCTV11 [19]
+https://iptv.raind.fun/667987558
+#EXTINF:-1 group-title="01 央视",CCTV12 [01]
+http://bobohome.ignorelist.com:20247/migu?id=673168185
+#EXTINF:-1 group-title="01 央视",CCTV12 [02]
+http://xch819.cn:7788/673168185
+#EXTINF:-1 group-title="01 央视",CCTV12 [03]
+http://mg.cttv.vip/673168185
+#EXTINF:-1 group-title="01 央视",CCTV12 [04]
+http://175.24.134.198:1234/673168185
+#EXTINF:-1 group-title="01 央视",CCTV12 [05]
+https://my9.ltd/tv/migu/?pid=673168185
+#EXTINF:-1 group-title="01 央视",CCTV12 [06]
+http://38.75.136.137:98/gslb/dsdqpub/cctv12hd.m3u8?auth=testpub
+#EXTINF:-1 group-title="01 央视",CCTV12 [07]
+http://38.75.136.137:98/gslb/dsdqbv/cctv12hd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV12 [08]
+http://38.75.136.137:98/gslb/dsdqca/cctv12hd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV12 [09]
+http://38.75.136.137:98/gslb/dsdqca/xzwshd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV12 [10]
+http://120.76.248.139/live/bfgd/4200000131.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV12 [11]
+http://107.150.60.122/live/cctv12hd.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV12 [12]
+http://192.151.150.154/live/cctv12hd.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV12 [13]
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV12 [14]
+http://111.29.9.33:6610/000000001000/1000000001000001640/index.m3u8?channel-id=bestzb&Contentid=1000000001000001640&livemode=1&stbId=3
+#EXTINF:-1 group-title="01 央视",CCTV12 [15]
+http://120.87.19.109:80/PLTV/88888973/224/3221225748/10000100000000060000000000334583_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3x0v3FNtCsyJWS9Ixz8fGZcwWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="01 央视",CCTV12 [16]
+http://120.87.19.109:80/PLTV/88888973/224/3221225742/10000100000000060000000000334548_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3x80ZHxx5Cstq7XfZ0vm9DrAWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="01 央视",CCTV12 [17]
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226748/1.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV12 [18]
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226723/1.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV12 [19]
+http://k.061899.xyz/k.php?id=cctv12
+#EXTINF:-1 group-title="01 央视",CCTV13 [01]
+https://10.fast.hidns.vip/163189/cctv13/
+#EXTINF:-1 group-title="01 央视",CCTV13 [02]
+http://bobohome.ignorelist.com:20247/migu?id=608807423
+#EXTINF:-1 group-title="01 央视",CCTV13 [03]
+http://xch819.cn:7788/608807423
+#EXTINF:-1 group-title="01 央视",CCTV13 [04]
+http://mg.cttv.vip/608807423
+#EXTINF:-1 group-title="01 央视",CCTV13 [05]
+http://175.24.134.198:1234/608807423
+#EXTINF:-1 group-title="01 央视",CCTV13 [06]
+https://my9.ltd/tv/migu/?pid=608807423
+#EXTINF:-1 group-title="01 央视",CCTV13 [07]
+http://38.75.136.137:98/gslb/dsdqpub/cctv13hd.m3u8?auth=testpub
+#EXTINF:-1 group-title="01 央视",CCTV13 [08]
+http://38.75.136.137:98/gslb/dsdqbv/cctv13hd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV13 [09]
+http://38.75.136.137:98/gslb/dsdqca/cctv13hd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV13 [10]
+http://38.75.136.137:98/gslb/dsdqca/hubwshd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV13 [11]
+http://38.75.136.137:98/gslb/dsdqca/ybwshd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV13 [12]
+http://120.76.248.139/live/bfgd/4200000067.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV13 [13]
+http://107.150.60.122/live/cctv13hd.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV13 [14]
+http://192.151.150.154/live/cctv13hd.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV13 [15]
+http://173.208.212.130:8181/1080p/cctv13.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV13 [16]
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV13 [17]
+http://111.29.9.33:6610/000000001000/1000000002000021303/index.m3u8?channel-id=bestzb&Contentid=1000000002000021303&livemode=1&stbId=3
+#EXTINF:-1 group-title="01 央视",CCTV13 [18]
+http://120.87.19.109:80/PLTV/88888973/224/3221225751/10000100000000060000000000334589_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xa1qGWLOEjiDvB8X2oJ40UQWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="01 央视",CCTV13 [19]
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226717/1.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV14 [01]
+http://k.061899.xyz/k.php?id=cctv14
+#EXTINF:-1 group-title="01 央视",CCTV14 [02]
+http://38.75.136.137:98/gslb/dsdqpub/cctv14hd.m3u8?auth=testpub
+#EXTINF:-1 group-title="01 央视",CCTV14 [03]
+http://120.76.248.139/live/bfgd/4200000132.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV14 [04]
+http://107.150.60.122/live/cctv14hd.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV14 [05]
+http://192.151.150.154/live/cctv14hd.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV14 [06]
+http://198.204.228.26/live/cctv14hd.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV14 [07]
+http://bztv.tvbus.cc:8081/cdnlive/cctv14.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV14 [08]
+http://173.208.212.130:8181/720p/cctv14.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV14 [09]
+http://173.208.212.130:8181/1080p/cctv14.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV14 [10]
+http://183.129.255.66:8480/hls/15/index.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV14 [11]
+http://223.166.245.157:13001/cctv14.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV14 [12]
+http://221.7.175.154:8445/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01 央视",CCTV14 [13]
+http://112.123.243.37:50085/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="01 央视",CCTV14 [14]
+http://123.160.173.129:85/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01 央视",CCTV14 [15]
+http://1.24.39.180:9003/hls/14/index.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV14 [16]
+http://my1nas.dpdns.org:1234/624878440
+#EXTINF:-1 group-title="01 央视",CCTV14 [17]
+http://mg.cttv.vip/624878440
+#EXTINF:-1 group-title="01 央视",CCTV14 [18]
+http://113.57.140.161:10081/newlive/live/hls/15/live.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV14 [19]
+http://223.78.65.165:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01 央视",CCTV15 [01]
+http://bobohome.ignorelist.com:20247/migu?id=673168223
+#EXTINF:-1 group-title="01 央视",CCTV15 [02]
+http://xch819.cn:7788/673168223
+#EXTINF:-1 group-title="01 央视",CCTV15 [03]
+http://mg.cttv.vip/673168223
+#EXTINF:-1 group-title="01 央视",CCTV15 [04]
+http://175.24.134.198:1234/673168223
+#EXTINF:-1 group-title="01 央视",CCTV15 [05]
+https://my9.ltd/tv/migu/?pid=673168223
+#EXTINF:-1 group-title="01 央视",CCTV15 [06]
+http://38.75.136.137:98/gslb/dsdqpub/cctv15hd.m3u8?auth=testpub
+#EXTINF:-1 group-title="01 央视",CCTV15 [07]
+http://38.75.136.137:98/gslb/dsdqbv/cctv15hd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV15 [08]
+http://38.75.136.137:98/gslb/dsdqca/cctv15hd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV15 [09]
+http://38.75.136.137:98/gslb/dsdqca/jxwshd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV15 [10]
+http://38.75.136.137:98/gslb/dsdqca/chcymdyhd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV15 [11]
+http://120.76.248.139/live/bfgd/4200000133.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV15 [12]
+http://107.150.60.122/live/cctv15hd.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV15 [13]
+http://192.151.150.154/live/cctv15hd.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV15 [14]
+http://198.204.228.26/live/cctv15hd.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV15 [15]
+http://173.208.212.130:8181/720p/cctv15.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV15 [16]
+http://173.208.212.130:8181/1080p/cctv15.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV15 [17]
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV15 [18]
+http://111.29.9.33:6610/000000001000/1000000002000008163/index.m3u8?channel-id=bestzb&Contentid=1000000002000008163&livemode=1&stbId=3
+#EXTINF:-1 group-title="01 央视",CCTV15 [19]
+http://120.87.19.109:80/PLTV/88888973/224/3221225756/10000100000000060000000000334620_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xpcuHQDY70OMGYO2iva08mgWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="01 央视",CCTV17 [01]
+http://bobohome.ignorelist.com:20247/migu?id=673168256
+#EXTINF:-1 group-title="01 央视",CCTV17 [02]
+http://xch819.cn:7788/673168256
+#EXTINF:-1 group-title="01 央视",CCTV17 [03]
+http://mg.cttv.vip/673168256
+#EXTINF:-1 group-title="01 央视",CCTV17 [04]
+http://175.24.134.198:1234/673168256
+#EXTINF:-1 group-title="01 央视",CCTV17 [05]
+https://my9.ltd/tv/migu/?pid=673168256
+#EXTINF:-1 group-title="01 央视",CCTV17 [06]
+http://38.75.136.137:98/gslb/dsdqpub/cctv17hd.m3u8?auth=testpub
+#EXTINF:-1 group-title="01 央视",CCTV17 [07]
+http://38.75.136.137:98/gslb/dsdqbv/cctv17hd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV17 [08]
+http://38.75.136.137:98/gslb/dsdqca/cctv17hd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV17 [09]
+http://38.75.136.137:98/gslb/dsdqca/fhzwhd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="01 央视",CCTV17 [10]
+http://120.76.248.139/live/bfgd/4200000204.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV17 [11]
+http://107.150.60.122/live/cctv17hd.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV17 [12]
+http://192.151.150.154/live/cctv17hd.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV17 [13]
+http://198.204.228.26/live/cctv17hd.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV17 [14]
+http://173.208.212.130:8181/720p/cctv17.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV17 [15]
+http://173.208.212.130:8181/1080p/cctv17.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV17 [16]
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
+#EXTINF:-1 group-title="01 央视",CCTV17 [17]
+http://111.29.9.33:6610/000000001000/1000000005000056836/index.m3u8?channel-id=bestzb&Contentid=1000000005000056836&livemode=1&stbId=3
+#EXTINF:-1 group-title="01 央视",CCTV17 [18]
+http://120.87.19.109:80/PLTV/88888973/224/3221226566/10000100000000060000000001504118_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xtFnctJrkiKHr8oB0uQYIlwWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="01 央视",CCTV17 [19]
+http://120.87.19.109:80/PLTV/88888973/224/3221226661/10000100000000060000000002070294_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xoj3A5/8wu6VAt6xdVUR8JAWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="02 卫视",湖南卫视 [01]
+http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+#EXTINF:-1 group-title="02 卫视",湖南卫视 [02]
+http://38.75.136.137:98/gslb/dsdqpub/hnwshd.m3u8?auth=testpub
+#EXTINF:-1 group-title="02 卫视",湖南卫视 [03]
+http://38.75.136.137:98/gslb/dsdqbv/hnwshd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="02 卫视",湖南卫视 [04]
+http://38.75.136.137:98/gslb/dsdqca/hnwshd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="02 卫视",湖南卫视 [05]
+http://120.76.248.139/live/bfgd/4200000086.m3u8
+#EXTINF:-1 group-title="02 卫视",湖南卫视 [06]
+http://107.150.60.122/live/hnwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",湖南卫视 [07]
+http://192.151.150.154/live/hnwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",湖南卫视 [08]
+http://198.204.228.26/live/hnwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",湖南卫视 [09]
+http://173.208.212.130:8181/720p/hnws.m3u8
+#EXTINF:-1 group-title="02 卫视",湖南卫视 [10]
+http://173.208.212.130:8181/1080p/hnws.m3u8
+#EXTINF:-1 group-title="02 卫视",湖南卫视 [11]
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUNAN-HQ/G_HUNAN-HQ.m3u8
+#EXTINF:-1 group-title="02 卫视",湖南卫视 [12]
+http://go.bkpcp.top/mg/hunws
+#EXTINF:-1 group-title="02 卫视",湖南卫视 [13]
+http://111.29.9.33:6610/000000001000/1000000001000009115/index.m3u8?channel-id=bestzb&Contentid=1000000001000009115&livemode=1&stbId=3
+#EXTINF:-1 group-title="02 卫视",湖南卫视 [14]
+http://120.87.19.109:80/PLTV/88888973/224/3221225682/10000100000000060000000000333514_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xkkBoJ8GlARcWJaHjXoIMUwWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="02 卫视",湖南卫视 [15]
+http://120.87.19.109:80/PLTV/88888973/224/3221225716/10000100000000060000000000334645_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xRffI/jOcETC/ThwtpB1CewWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="02 卫视",湖南卫视 [16]
+http://120.87.19.109:80/PLTV/88888973/224/3221226686/371266843.smil/01.m3u8?fmt=ts2hls,1,01.m3u8&rrsip=120.87.4.103:80&zoneoffset=0&servicetype=1&icpid=&limitflux=-1&limitdur=-1&tenantId=8601&accountinfo=ZErBHdoicx6KA8k34VvsyxmZWqqhmoqWnjwSzvmAgjq8m6DMrBjwBDjtfkmBgyvoi2n%2FkYZZroy5c4pnOUwIF4AclWfix7PWG49A8ZruedFGAMCQWKP%2FVYv0YgXiGkmJ%3A20260214223934%2C10500001346793%2C27.45.45.191%2C20260214223934%2Curn%3AHuawei%3AliveTV%3AXTV371266842%2C10001000211336%2C-1%2C0%2C1%2C%2C%2C2%2C%2C%2C%2C2%2C%2C371266843%2CEND&GuardEncType=2
+#EXTINF:-1 group-title="02 卫视",湖南卫视 [17]
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226698/1.m3u8
+#EXTINF:-1 group-title="02 卫视",湖南卫视 [18]
+http://k.061899.xyz/k.php?id=hunws
+#EXTINF:-1 group-title="02 卫视",湖南卫视 [19]
+http://bztv.tvbus.cc:8081/cdnlive/hnws.m3u8
+#EXTINF:-1 group-title="02 卫视",浙江卫视 [01]
+http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
+#EXTINF:-1 group-title="02 卫视",浙江卫视 [02]
+http://38.75.136.137:98/gslb/dsdqpub/zjwshd.m3u8?auth=testpub
+#EXTINF:-1 group-title="02 卫视",浙江卫视 [03]
+http://38.75.136.137:98/gslb/dsdqca/zjwshd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="02 卫视",浙江卫视 [04]
+http://120.76.248.139/live/bfgd/4200000094.m3u8
+#EXTINF:-1 group-title="02 卫视",浙江卫视 [05]
+http://107.150.60.122/live/zjwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",浙江卫视 [06]
+http://192.151.150.154/live/zjwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",浙江卫视 [07]
+http://198.204.228.26/live/zjwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",浙江卫视 [08]
+http://198.204.228.26/live/zjws4k.m3u8
+#EXTINF:-1 group-title="02 卫视",浙江卫视 [09]
+http://173.208.212.130:8181/720p/zjws.m3u8
+#EXTINF:-1 group-title="02 卫视",浙江卫视 [10]
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ZHEJIANG-HQ/G_ZHEJIANG-HQ.m3u8
+#EXTINF:-1 group-title="02 卫视",浙江卫视 [11]
+http://go.bkpcp.top/mg/zjws
+#EXTINF:-1 group-title="02 卫视",浙江卫视 [12]
+http://111.29.9.33:6610/000000001000/1000000001000009806/index.m3u8?channel-id=bestzb&Contentid=1000000001000009806&livemode=1&stbId=3
+#EXTINF:-1 group-title="02 卫视",浙江卫视 [13]
+http://120.87.19.109:80/PLTV/88888973/224/3221225684/10000100000000060000000000334089_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3x2mVHY7ohmnzRi8/gbtm59QWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="02 卫视",浙江卫视 [14]
+http://120.87.19.109:80/PLTV/88888973/224/3221225713/10000100000000060000000000334649_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xSfxiAMTTPW0lA7dr5bVLyAWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="02 卫视",浙江卫视 [15]
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226690/1.m3u8
+#EXTINF:-1 group-title="02 卫视",浙江卫视 [16]
+http://k.061899.xyz/k.php?id=zjws
+#EXTINF:-1 group-title="02 卫视",浙江卫视 [17]
+http://bztv.tvbus.cc:8081/cdnlive/zjws.m3u8
+#EXTINF:-1 group-title="02 卫视",浙江卫视 [18]
+https://iptv.raind.fun/relay/ysp-zjws.m3u8
+#EXTINF:-1 group-title="02 卫视",浙江卫视 [19]
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476909.m3u8
+#EXTINF:-1 group-title="02 卫视",江苏卫视 [01]
+http://bobohome.ignorelist.com:20247/migu?id=623899368
+#EXTINF:-1 group-title="02 卫视",江苏卫视 [02]
+http://xch819.cn:7788/623899368
+#EXTINF:-1 group-title="02 卫视",江苏卫视 [03]
+http://mg.cttv.vip/623899368
+#EXTINF:-1 group-title="02 卫视",江苏卫视 [04]
+http://175.24.134.198:1234/623899368
+#EXTINF:-1 group-title="02 卫视",江苏卫视 [05]
+https://my9.ltd/tv/migu/?pid=623899368
+#EXTINF:-1 group-title="02 卫视",江苏卫视 [06]
+http://38.75.136.137:98/gslb/dsdqpub/jswshd.m3u8?auth=testpub
+#EXTINF:-1 group-title="02 卫视",江苏卫视 [07]
+http://38.75.136.137:98/gslb/dsdqca/jswshd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="02 卫视",江苏卫视 [08]
+http://120.76.248.139/live/bfgd/4200000085.m3u8
+#EXTINF:-1 group-title="02 卫视",江苏卫视 [09]
+http://107.150.60.122/live/jswshd.m3u8
+#EXTINF:-1 group-title="02 卫视",江苏卫视 [10]
+http://192.151.150.154/live/jswshd.m3u8
+#EXTINF:-1 group-title="02 卫视",江苏卫视 [11]
+http://198.204.228.26/live/jswshd.m3u8
+#EXTINF:-1 group-title="02 卫视",江苏卫视 [12]
+http://198.204.228.26/live/jsws4k.m3u8
+#EXTINF:-1 group-title="02 卫视",江苏卫视 [13]
+http://173.208.212.130:8181/720p/jsws.m3u8
+#EXTINF:-1 group-title="02 卫视",江苏卫视 [14]
+http://173.208.212.130:8181/1080p/jsws.m3u8
+#EXTINF:-1 group-title="02 卫视",江苏卫视 [15]
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGSU-HQ/G_JIANGSU-HQ.m3u8
+#EXTINF:-1 group-title="02 卫视",江苏卫视 [16]
+http://111.29.9.33:6610/000000001000/1000000001000001828/index.m3u8?channel-id=bestzb&Contentid=1000000001000001828&livemode=1&stbId=3
+#EXTINF:-1 group-title="02 卫视",江苏卫视 [17]
+http://120.87.19.109:80/PLTV/88888973/224/3221225685/10000100000000060000000000333755_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3x8gF4mryrhqsqlbIuteHHNQWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="02 卫视",江苏卫视 [18]
+http://120.87.19.109:80/PLTV/88888973/224/3221225710/10000100000000060000000000334652_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3x/DExMS+T0x2vFDjtB1tUqwWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="02 卫视",江苏卫视 [19]
+http://120.87.19.109:80/PLTV/88888973/224/3221226714/371266888.smil/01.m3u8?fmt=ts2hls,1,01.m3u8&rrsip=120.87.4.103:80&zoneoffset=0&servicetype=1&icpid=&limitflux=-1&limitdur=-1&tenantId=8601&accountinfo=ZErBHdoicx6KA8k34VvsyxmZWqqhmoqWnjwSzvmAgjq8m6DMrBjwBDjtfkmBgyvoi2n%2FkYZZroy5c4pnOUwIF9VlHXqKSARWKoBip%2F%2FsPYdGAMCQWKP%2FVYv0YgXiGkmJ%3A20260214223934%2C10500001346793%2C27.45.45.191%2C20260214223934%2Curn%3AHuawei%3AliveTV%3AXTV371266887%2C10001000211336%2C-1%2C0%2C1%2C%2C%2C2%2C%2C%2C%2C2%2C%2C371266888%2CEND&GuardEncType=2
+#EXTINF:-1 group-title="02 卫视",东方卫视 [01]
+https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
+#EXTINF:-1 group-title="02 卫视",东方卫视 [02]
+http://bobohome.ignorelist.com:20247/migu?id=651632648
+#EXTINF:-1 group-title="02 卫视",东方卫视 [03]
+http://xch819.cn:7788/651632648
+#EXTINF:-1 group-title="02 卫视",东方卫视 [04]
+http://mg.cttv.vip/651632648
+#EXTINF:-1 group-title="02 卫视",东方卫视 [05]
+http://175.24.134.198:1234/651632648
+#EXTINF:-1 group-title="02 卫视",东方卫视 [06]
+https://my9.ltd/tv/migu/?pid=651632648
+#EXTINF:-1 group-title="02 卫视",东方卫视 [07]
+http://38.75.136.137:98/gslb/dsdqpub/dfwshd.m3u8?auth=testpub
+#EXTINF:-1 group-title="02 卫视",东方卫视 [08]
+http://38.75.136.137:98/gslb/dsdqbv/dfwshd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="02 卫视",东方卫视 [09]
+http://38.75.136.137:98/gslb/dsdqca/dfwshd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="02 卫视",东方卫视 [10]
+http://120.76.248.139/live/bfgd/4200000093.m3u8
+#EXTINF:-1 group-title="02 卫视",东方卫视 [11]
+http://107.150.60.122/live/dfwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",东方卫视 [12]
+http://192.151.150.154/live/dfwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",东方卫视 [13]
+http://198.204.228.26/live/dfwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",东方卫视 [14]
+http://173.208.212.130:8181/720p/dfws.m3u8
+#EXTINF:-1 group-title="02 卫视",东方卫视 [15]
+http://by4.nty.tv189.cn/live/tm-xpdfws-4000k.m3u8
+#EXTINF:-1 group-title="02 卫视",东方卫视 [16]
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGFANG-HQ/G_DONGFANG-HQ.m3u8
+#EXTINF:-1 group-title="02 卫视",东方卫视 [17]
+http://go.bkpcp.top/mg/dfws
+#EXTINF:-1 group-title="02 卫视",东方卫视 [18]
+http://111.29.9.33:6610/000000001000/1000000001000005866/index.m3u8?channel-id=bestzb&Contentid=1000000001000005866&livemode=1&stbId=3
+#EXTINF:-1 group-title="02 卫视",东方卫视 [19]
+http://120.87.19.109:80/PLTV/88888973/224/3221225686/10000100000000060000000000333818_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xYs2oelcrWhz3Z2r9JG+IlwWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="02 卫视",山东卫视 [01]
+http://38.75.136.137:98/gslb/dsdqpub/sdwshd.m3u8?auth=testpub
+#EXTINF:-1 group-title="02 卫视",山东卫视 [02]
+http://38.75.136.137:98/gslb/dsdqca/sdwshd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="02 卫视",山东卫视 [03]
+http://120.76.248.139/live/bfgd/4200000099.m3u8
+#EXTINF:-1 group-title="02 卫视",山东卫视 [04]
+http://107.150.60.122/live/sdwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",山东卫视 [05]
+http://192.151.150.154/live/sdwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",山东卫视 [06]
+http://198.204.228.26/live/sdwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",山东卫视 [07]
+http://198.204.228.26/live/sdws4k.m3u8
+#EXTINF:-1 group-title="02 卫视",山东卫视 [08]
+http://173.208.212.130:8181/720p/sdws.m3u8
+#EXTINF:-1 group-title="02 卫视",山东卫视 [09]
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANDONG-HQ/G_SHANDONG-HQ.m3u8
+#EXTINF:-1 group-title="02 卫视",山东卫视 [10]
+http://111.29.9.33:6610/000000001000/1000000001000012807/index.m3u8?channel-id=bestzb&Contentid=1000000001000012807&livemode=1&stbId=3
+#EXTINF:-1 group-title="02 卫视",山东卫视 [11]
+http://120.87.19.109:80/PLTV/88888973/224/3221225690/10000100000000060000000000333859_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xatAwmvhnHm6/t3z4H8RxYQWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="02 卫视",山东卫视 [12]
+http://120.87.19.109:80/PLTV/88888973/224/3221225758/10000100000000060000000000334623_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xc0g8qb26m/B5LC+MPknpTwWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="02 卫视",山东卫视 [13]
+http://120.87.19.109:80/PLTV/88888973/224/3221226694/371266914.smil/01.m3u8?fmt=ts2hls,1,01.m3u8&rrsip=120.87.4.103:80&zoneoffset=0&servicetype=1&icpid=&limitflux=-1&limitdur=-1&tenantId=8601&accountinfo=ZErBHdoicx6KA8k34VvsyxmZWqqhmoqWnjwSzvmAgjq8m6DMrBjwBDjtfkmBgyvoi2n%2FkYZZroy5c4pnOUwIF6Yfz6vhWACWrMi2nukP%2Fk9GAMCQWKP%2FVYv0YgXiGkmJ%3A20260214223934%2C10500001346793%2C27.45.45.191%2C20260214223934%2Curn%3AHuawei%3AliveTV%3AXTV371266913%2C10001000211336%2C-1%2C0%2C1%2C%2C%2C2%2C%2C%2C%2C2%2C%2C371266914%2CEND&GuardEncType=2
+#EXTINF:-1 group-title="02 卫视",山东卫视 [14]
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226693/1.m3u8
+#EXTINF:-1 group-title="02 卫视",山东卫视 [15]
+http://k.061899.xyz/k.php?id=sdws
+#EXTINF:-1 group-title="02 卫视",山东卫视 [16]
+http://bztv.tvbus.cc:8081/cdnlive/sdws.m3u8
+#EXTINF:-1 group-title="02 卫视",山东卫视 [17]
+https://iptv.raind.fun/relay/ysp-sdws.m3u8
+#EXTINF:-1 group-title="02 卫视",山东卫视 [18]
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708860.m3u8
+#EXTINF:-1 group-title="02 卫视",山东卫视 [19]
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=5000000004000020424&livemode=1&stbId=yu&mode=1&
+#EXTINF:-1 group-title="02 卫视",广东卫视 [01]
+http://173.208.234.146/live/nfws.m3u8
+#EXTINF:-1 group-title="02 卫视",广东卫视 [02]
+http://bobohome.ignorelist.com:20247/migu?id=608831231
+#EXTINF:-1 group-title="02 卫视",广东卫视 [03]
+http://xch819.cn:7788/608831231
+#EXTINF:-1 group-title="02 卫视",广东卫视 [04]
+http://mg.cttv.vip/608831231
+#EXTINF:-1 group-title="02 卫视",广东卫视 [05]
+http://175.24.134.198:1234/608831231
+#EXTINF:-1 group-title="02 卫视",广东卫视 [06]
+https://my9.ltd/tv/migu/?pid=608831231
+#EXTINF:-1 group-title="02 卫视",广东卫视 [07]
+http://38.75.136.137:98/gslb/dsdqpub/gdwshd.m3u8?auth=testpub
+#EXTINF:-1 group-title="02 卫视",广东卫视 [08]
+http://120.76.248.139/live/bfgd/4200000092.m3u8
+#EXTINF:-1 group-title="02 卫视",广东卫视 [09]
+http://107.150.60.122/live/gdwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",广东卫视 [10]
+http://192.151.150.154/live/gdwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",广东卫视 [11]
+http://198.204.228.26/live/gdwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",广东卫视 [12]
+http://198.204.228.26/live/gdws4k.m3u8
+#EXTINF:-1 group-title="02 卫视",广东卫视 [13]
+http://173.208.212.130:8181/720p/gdws.m3u8
+#EXTINF:-1 group-title="02 卫视",广东卫视 [14]
+http://by4.nty.tv189.cn/live/tm-ysgdws-4000k.m3u8
+#EXTINF:-1 group-title="02 卫视",广东卫视 [15]
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGDONG-HQ/G_GUANGDONG-HQ.m3u8
+#EXTINF:-1 group-title="02 卫视",广东卫视 [16]
+http://111.29.9.33:6610/000000001000/1000000001000014176/index.m3u8?channel-id=bestzb&Contentid=1000000001000014176&livemode=1&stbId=3
+#EXTINF:-1 group-title="02 卫视",广东卫视 [17]
+http://120.87.19.109:80/PLTV/88888973/224/3221225766/10000100000000060000000000337111_0.smil/01.m3u8?fmt=ts2hls,504,01.m3u8&accountinfo=Wti4h1vlszvIgmJ2Rn+JT30YqhIlb959YafU65xwPQuFI6KpBBcFipVQNWSpm9U4cljBwkAKGt2Lq1W8IgjWjgzcX+uhk0/ut3dCvLMCowniek5vI5PoY2MhAg+QWDrm:20181110091937,END&GuardEncType=8601
+#EXTINF:-1 group-title="02 卫视",广东卫视 [18]
+http://120.87.19.109:80/PLTV/88888973/224/3221225770/10000100000000060000000000337082_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xmdVsOJ5vPz+PW+osJJWsyAWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="02 卫视",广东卫视 [19]
+http://120.87.19.109:80/PLTV/88888973/224/3221226702/371164168.smil/01.m3u8?fmt=ts2hls,1,01.m3u8&rrsip=120.87.4.103:80&zoneoffset=0&servicetype=1&icpid=&limitflux=-1&limitdur=-1&tenantId=8601&accountinfo=ZErBHdoicx6KA8k34VvsyxmZWqqhmoqWnjwSzvmAgjq8m6DMrBjwBDjtfkmBgyvoi2n%2FkYZZroy5c4pnOUwIF0b4KWe%2FIRdbiEb8SokWJtVGAMCQWKP%2FVYv0YgXiGkmJ%3A20260214223934%2C10500001346793%2C27.45.45.191%2C20260214223934%2Curn%3AHuawei%3AliveTV%3AXTV371164167%2C10001000211336%2C-1%2C0%2C1%2C%2C%2C2%2C%2C%2C%2C2%2C%2C371164168%2CEND&GuardEncType=2
+#EXTINF:-1 group-title="02 卫视",北京卫视 [01]
+http://bobohome.ignorelist.com:20247/migu?id=630287636
+#EXTINF:-1 group-title="02 卫视",北京卫视 [02]
+http://xch819.cn:7788/630287636
+#EXTINF:-1 group-title="02 卫视",北京卫视 [03]
+http://mg.cttv.vip/630287636
+#EXTINF:-1 group-title="02 卫视",北京卫视 [04]
+http://175.24.134.198:1234/630287636
+#EXTINF:-1 group-title="02 卫视",北京卫视 [05]
+https://my9.ltd/tv/migu/?pid=630287636
+#EXTINF:-1 group-title="02 卫视",北京卫视 [06]
+http://38.75.136.137:98/gslb/dsdqpub/bjwshd.m3u8?auth=testpub
+#EXTINF:-1 group-title="02 卫视",北京卫视 [07]
+http://38.75.136.137:98/gslb/dsdqbv/bjwshd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="02 卫视",北京卫视 [08]
+http://38.75.136.137:98/gslb/dsdqca/bjwshd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="02 卫视",北京卫视 [09]
+http://120.76.248.139/live/bfgd/4200000083.m3u8
+#EXTINF:-1 group-title="02 卫视",北京卫视 [10]
+http://107.150.60.122/live/bjwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",北京卫视 [11]
+http://192.151.150.154/live/bjwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",北京卫视 [12]
+http://198.204.228.26/live/bjwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",北京卫视 [13]
+http://173.208.212.130:8181/720p/bjws.m3u8
+#EXTINF:-1 group-title="02 卫视",北京卫视 [14]
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BEIJING-HQ/G_BEIJING-HQ.m3u8
+#EXTINF:-1 group-title="02 卫视",北京卫视 [15]
+http://43.132.81.161:80/brtv-play.v.btime.com/live/btv_sn_20170706_s1.m3u8
+#EXTINF:-1 group-title="02 卫视",北京卫视 [16]
+http://111.29.9.33:6610/000000001000/1000000001000017156/index.m3u8?channel-id=bestzb&Contentid=1000000001000017156&livemode=1&stbId=3
+#EXTINF:-1 group-title="02 卫视",北京卫视 [17]
+http://120.87.19.109:80/PLTV/88888973/224/3221225688/10000100000000060000000000333853_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xP1nCG8AWssDJrTAHC0A/mwWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="02 卫视",北京卫视 [18]
+http://120.87.19.109:80/PLTV/88888973/224/3221225706/10000100000000060000000000334665_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xBoFfxzPDs5zabSchRXYydgWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="02 卫视",北京卫视 [19]
+http://120.87.19.109:80/PLTV/88888973/224/3221226693/10000100000000060000000002365332_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3x7Yf9wK0uBxscv4nw7flMaQWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="02 卫视",四川卫视 [01]
+http://38.75.136.137:98/gslb/dsdqpub/scwshd.m3u8?auth=testpub
+#EXTINF:-1 group-title="02 卫视",四川卫视 [02]
+http://120.76.248.139/live/bfgd/4200000103.m3u8
+#EXTINF:-1 group-title="02 卫视",四川卫视 [03]
+http://107.150.60.122/live/scwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",四川卫视 [04]
+http://192.151.150.154/live/scwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",四川卫视 [05]
+http://198.204.228.26/live/scwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",四川卫视 [06]
+http://198.204.228.26/live/scws4k.m3u8
+#EXTINF:-1 group-title="02 卫视",四川卫视 [07]
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SICHUAN-HQ/G_SICHUAN-HQ.m3u8
+#EXTINF:-1 group-title="02 卫视",四川卫视 [08]
+http://111.29.9.33:6610/000000001000/1000000002000016825/index.m3u8?channel-id=bestzb&Contentid=1000000002000016825&livemode=1&stbId=3
+#EXTINF:-1 group-title="02 卫视",四川卫视 [09]
+http://120.87.19.109:80/PLTV/88888973/224/3221225668/10000100000000060000000000331423_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xx5E4xvrqwXbSgntHWQu+FAWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="02 卫视",四川卫视 [10]
+http://120.87.19.109:80/PLTV/88888973/224/3221225712/10000100000000060000000000334651_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xGT2Z7AIrKeqae4qKuWMvHwWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="02 卫视",四川卫视 [11]
+http://120.87.19.109:80/PLTV/88888973/224/3221226689/371266867.smil/01.m3u8?fmt=ts2hls,1,01.m3u8&rrsip=120.87.4.103:80&zoneoffset=0&servicetype=1&icpid=&limitflux=-1&limitdur=-1&tenantId=8601&accountinfo=ZErBHdoicx6KA8k34VvsyxmZWqqhmoqWnjwSzvmAgjq8m6DMrBjwBDjtfkmBgyvoi2n%2FkYZZroy5c4pnOUwIF%2F12%2BzV%2FNqzIIOihgu6DSEJGAMCQWKP%2FVYv0YgXiGkmJ%3A20260214223934%2C10500001346793%2C27.45.45.191%2C20260214223934%2Curn%3AHuawei%3AliveTV%3AXTV371266866%2C10001000211336%2C-1%2C0%2C1%2C%2C%2C2%2C%2C%2C%2C2%2C%2C371266867%2CEND&GuardEncType=2
+#EXTINF:-1 group-title="02 卫视",四川卫视 [12]
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226659/1.m3u8
+#EXTINF:-1 group-title="02 卫视",四川卫视 [13]
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226697/1.m3u8
+#EXTINF:-1 group-title="02 卫视",四川卫视 [14]
+http://k.061899.xyz/k.php?id=scws
+#EXTINF:-1 group-title="02 卫视",四川卫视 [15]
+http://bztv.tvbus.cc:8081/cdnlive/scws.m3u8
+#EXTINF:-1 group-title="02 卫视",四川卫视 [16]
+https://iptv.raind.fun/relay/ysp-scws.m3u8
+#EXTINF:-1 group-title="02 卫视",四川卫视 [17]
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476917.m3u8
+#EXTINF:-1 group-title="02 卫视",四川卫视 [18]
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=5000000004000006119&livemode=1&stbId=yu&mode=1&
+#EXTINF:-1 group-title="02 卫视",四川卫视 [19]
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=1000000002000016825&livemode=1&stbId=yu&mode=1&
+#EXTINF:-1 group-title="02 卫视",河南卫视 [01]
+http://bobohome.ignorelist.com:20247/migu?id=790187291
+#EXTINF:-1 group-title="02 卫视",河南卫视 [02]
+http://xch819.cn:7788/790187291
+#EXTINF:-1 group-title="02 卫视",河南卫视 [03]
+http://mg.cttv.vip/790187291
+#EXTINF:-1 group-title="02 卫视",河南卫视 [04]
+http://175.24.134.198:1234/790187291
+#EXTINF:-1 group-title="02 卫视",河南卫视 [05]
+https://my9.ltd/tv/migu/?pid=790187291
+#EXTINF:-1 group-title="02 卫视",河南卫视 [06]
+http://38.75.136.137:98/gslb/dsdqpub/hawshd.m3u8?auth=testpub
+#EXTINF:-1 group-title="02 卫视",河南卫视 [07]
+http://120.76.248.139/live/bfgd/4200000339.m3u8
+#EXTINF:-1 group-title="02 卫视",河南卫视 [08]
+http://107.150.60.122/live/hawshd.m3u8
+#EXTINF:-1 group-title="02 卫视",河南卫视 [09]
+http://by4.nty.tv189.cn/live/tm-dxhenanws-4000k.m3u8
+#EXTINF:-1 group-title="02 卫视",河南卫视 [10]
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8
+#EXTINF:-1 group-title="02 卫视",河南卫视 [11]
+http://111.29.9.33:6610/000000001000/5000000011000031119/index.m3u8?channel-id=bestzb&Contentid=5000000011000031119&livemode=1&stbId=3
+#EXTINF:-1 group-title="02 卫视",河南卫视 [12]
+http://120.87.19.109:80/PLTV/88888973/224/3221225669/10000100000000060000000000331451_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xHloosjGQm0n2ol8ZhVnzywWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="02 卫视",河南卫视 [13]
+http://120.87.19.109:80/PLTV/88888973/224/3221226672/10000100000000060000000002070295_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xdmQFXYaZYF8xoq5abpqZcAWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="02 卫视",河南卫视 [14]
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226668/1.m3u8
+#EXTINF:-1 group-title="02 卫视",河南卫视 [15]
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226687/1.m3u8
+#EXTINF:-1 group-title="02 卫视",河南卫视 [16]
+http://k.061899.xyz/k.php?id=hnws
+#EXTINF:-1 group-title="02 卫视",河南卫视 [17]
+https://iptv.raind.fun/790187291
+#EXTINF:-1 group-title="02 卫视",河南卫视 [18]
+http://192.151.150.154/live/hawshd.m3u8
+#EXTINF:-1 group-title="02 卫视",河南卫视 [19]
+http://198.204.228.26/live/hawshd.m3u8
+#EXTINF:-1 group-title="02 卫视",湖北卫视 [01]
+http://bobohome.ignorelist.com:20247/migu?id=947472496
+#EXTINF:-1 group-title="02 卫视",湖北卫视 [02]
+http://xch819.cn:7788/947472496
+#EXTINF:-1 group-title="02 卫视",湖北卫视 [03]
+http://mg.cttv.vip/947472496
+#EXTINF:-1 group-title="02 卫视",湖北卫视 [04]
+http://175.24.134.198:1234/947472496
+#EXTINF:-1 group-title="02 卫视",湖北卫视 [05]
+https://my9.ltd/tv/migu/?pid=947472496
+#EXTINF:-1 group-title="02 卫视",湖北卫视 [06]
+http://38.75.136.137:98/gslb/dsdqpub/hbwshd.m3u8?auth=testpub
+#EXTINF:-1 group-title="02 卫视",湖北卫视 [07]
+http://38.75.136.137:98/gslb/dsdqca/hbwshd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="02 卫视",湖北卫视 [08]
+http://120.76.248.139/live/bfgd/4200000102.m3u8
+#EXTINF:-1 group-title="02 卫视",湖北卫视 [09]
+http://107.150.60.122/live/hbwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",湖北卫视 [10]
+http://192.151.150.154/live/hbwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",湖北卫视 [11]
+http://198.204.228.26/live/hbwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",湖北卫视 [12]
+http://by4.nty.tv189.cn/live/tm-dxhbws-4000k.m3u8
+#EXTINF:-1 group-title="02 卫视",湖北卫视 [13]
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUBEI-HQ/G_HUBEI-HQ.m3u8
+#EXTINF:-1 group-title="02 卫视",湖北卫视 [14]
+http://111.29.9.33:6610/000000001000/1000000001000010355/index.m3u8?channel-id=bestzb&Contentid=1000000001000010355&livemode=1&stbId=3
+#EXTINF:-1 group-title="02 卫视",湖北卫视 [15]
+http://120.87.19.109:80/PLTV/88888973/224/3221225664/10000100000000060000000000331311_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xw1E+gedfdIrlVObbJn1gIQWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="02 卫视",湖北卫视 [16]
+http://120.87.19.109:80/PLTV/88888973/224/3221225714/10000100000000060000000000334648_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xzoMYcTd1NSYwHJ60F4mN/gWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="02 卫视",湖北卫视 [17]
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226713/1.m3u8
+#EXTINF:-1 group-title="02 卫视",湖北卫视 [18]
+http://k.061899.xyz/k.php?id=hubws
+#EXTINF:-1 group-title="02 卫视",湖北卫视 [19]
+https://iptv.raind.fun/947472496
+#EXTINF:-1 group-title="02 卫视",安徽卫视 [01]
+http://38.75.136.137:98/gslb/dsdqpub/ahwshd.m3u8?auth=testpub
+#EXTINF:-1 group-title="02 卫视",安徽卫视 [02]
+http://120.76.248.139/live/bfgd/4200000096.m3u8
+#EXTINF:-1 group-title="02 卫视",安徽卫视 [03]
+http://107.150.60.122/live/ahwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",安徽卫视 [04]
+http://192.151.150.154/live/ahwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",安徽卫视 [05]
+http://198.204.228.26/live/ahwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",安徽卫视 [06]
+http://173.208.212.130:8181/720p/ahws.m3u8
+#EXTINF:-1 group-title="02 卫视",安徽卫视 [07]
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ANHUI-HQ/G_ANHUI-HQ.m3u8
+#EXTINF:-1 group-title="02 卫视",安徽卫视 [08]
+http://111.29.9.33:6610/000000001000/1000000001000020780/index.m3u8?channel-id=bestzb&Contentid=1000000001000020780&livemode=1&stbId=3
+#EXTINF:-1 group-title="02 卫视",安徽卫视 [09]
+http://120.87.19.109:80/PLTV/88888973/224/3221225687/10000100000000060000000000333836_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3x7vD8xMFUhMRzk942k+HULAWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="02 卫视",安徽卫视 [10]
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226655/1.m3u8
+#EXTINF:-1 group-title="02 卫视",安徽卫视 [11]
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226664/1.m3u8
+#EXTINF:-1 group-title="02 卫视",安徽卫视 [12]
+http://k.061899.xyz/k.php?id=ahws
+#EXTINF:-1 group-title="02 卫视",安徽卫视 [13]
+http://bztv.tvbus.cc:8081/cdnlive/ahws.m3u8
+#EXTINF:-1 group-title="02 卫视",安徽卫视 [14]
+https://iptv.raind.fun/relay/ysp-ahws.m3u8
+#EXTINF:-1 group-title="02 卫视",安徽卫视 [15]
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708868.m3u8
+#EXTINF:-1 group-title="02 卫视",安徽卫视 [16]
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=5000000004000023002&livemode=1&stbId=yu&mode=1&
+#EXTINF:-1 group-title="02 卫视",安徽卫视 [17]
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=1000000001000020780&livemode=1&stbId=yu&mode=1&
+#EXTINF:-1 group-title="02 卫视",安徽卫视 [18]
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=1000000001000030159&livemode=1&stbId=yu&mode=1&
+#EXTINF:-1 group-title="02 卫视",安徽卫视 [19]
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=bestzb&Contentid=5000000001000027288&livemode=1&stbId=yu&mode=1&
+#EXTINF:-1 group-title="02 卫视",辽宁卫视 [01]
+http://bobohome.ignorelist.com:20247/migu?id=630291707
+#EXTINF:-1 group-title="02 卫视",辽宁卫视 [02]
+http://xch819.cn:7788/630291707
+#EXTINF:-1 group-title="02 卫视",辽宁卫视 [03]
+http://mg.cttv.vip/630291707
+#EXTINF:-1 group-title="02 卫视",辽宁卫视 [04]
+http://175.24.134.198:1234/630291707
+#EXTINF:-1 group-title="02 卫视",辽宁卫视 [05]
+https://my9.ltd/tv/migu/?pid=630291707
+#EXTINF:-1 group-title="02 卫视",辽宁卫视 [06]
+http://38.75.136.137:98/gslb/dsdqpub/lnwshd.m3u8?auth=testpub
+#EXTINF:-1 group-title="02 卫视",辽宁卫视 [07]
+http://38.75.136.137:98/gslb/dsdqca/lnwshd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="02 卫视",辽宁卫视 [08]
+http://120.76.248.139/live/bfgd/4200000058.m3u8
+#EXTINF:-1 group-title="02 卫视",辽宁卫视 [09]
+http://120.76.248.139/live/bfgd/4200000141.m3u8
+#EXTINF:-1 group-title="02 卫视",辽宁卫视 [10]
+http://120.76.248.139/live/bfgd/4200000185.m3u8
+#EXTINF:-1 group-title="02 卫视",辽宁卫视 [11]
+http://107.150.60.122/live/lnwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",辽宁卫视 [12]
+http://192.151.150.154/live/lnwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",辽宁卫视 [13]
+http://198.204.228.26/live/lnwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",辽宁卫视 [14]
+http://by4.nty.tv189.cn/live/tm-dxlnws-4000k.m3u8
+#EXTINF:-1 group-title="02 卫视",辽宁卫视 [15]
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_LIAONING-HQ/G_LIAONING-HQ.m3u8
+#EXTINF:-1 group-title="02 卫视",辽宁卫视 [16]
+http://111.29.9.33:6610/000000001000/1000000001000001945/index.m3u8?channel-id=bestzb&Contentid=1000000001000001945&livemode=1&stbId=3
+#EXTINF:-1 group-title="02 卫视",辽宁卫视 [17]
+http://120.87.19.109:80/PLTV/88888973/224/3221225665/10000100000000060000000000331318_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xDQ2GSMfNpd6dhRoU7jH1tQWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="02 卫视",辽宁卫视 [18]
+http://120.87.19.109:80/PLTV/88888973/224/3221225709/10000100000000060000000000334654_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xri7iW8TM4FqVhgIlqxiXkAWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="02 卫视",辽宁卫视 [19]
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226689/1.m3u8
+#EXTINF:-1 group-title="02 卫视",天津卫视 [01]
+http://38.75.136.137:98/gslb/dsdqpub/tjwshd.m3u8?auth=testpub
+#EXTINF:-1 group-title="02 卫视",天津卫视 [02]
+http://38.75.136.137:98/gslb/dsdqca/tjwshd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="02 卫视",天津卫视 [03]
+http://107.150.60.122/live/tjwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",天津卫视 [04]
+http://192.151.150.154/live/tjwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",天津卫视 [05]
+http://198.204.228.26/live/tjwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",天津卫视 [06]
+http://173.208.212.130:8181/720p/tjws.m3u8
+#EXTINF:-1 group-title="02 卫视",天津卫视 [07]
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_TIANJIN-HQ/G_TIANJIN-HQ.m3u8
+#EXTINF:-1 group-title="02 卫视",天津卫视 [08]
+http://111.29.9.33:6610/000000001000/1000000001000000831/index.m3u8?channel-id=bestzb&Contentid=1000000001000000831&livemode=1&stbId=3
+#EXTINF:-1 group-title="02 卫视",天津卫视 [09]
+http://120.87.19.109:80/PLTV/88888973/224/3221225689/10000100000000060000000000333854_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xolXJPi3usPhHnAyXyXUCigWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="02 卫视",天津卫视 [10]
+http://120.87.19.109:80/PLTV/88888973/224/3221225715/10000100000000060000000000334647_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xR3MULzW4pupEFSBkcD3zzAWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="02 卫视",天津卫视 [11]
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226686/1.m3u8
+#EXTINF:-1 group-title="02 卫视",天津卫视 [12]
+http://k.061899.xyz/k.php?id=tjws
+#EXTINF:-1 group-title="02 卫视",天津卫视 [13]
+http://bztv.tvbus.cc:8081/cdnlive/tjws.m3u8
+#EXTINF:-1 group-title="02 卫视",天津卫视 [14]
+https://iptv.raind.fun/relay/ysp-tjws.m3u8
+#EXTINF:-1 group-title="02 卫视",天津卫视 [15]
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708872.m3u8
+#EXTINF:-1 group-title="02 卫视",天津卫视 [16]
+http://115.57.90.137:85/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="02 卫视",天津卫视 [17]
+http://fuxin.yunjifei.top:999/tsfile/live/0135_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="02 卫视",天津卫视 [18]
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=5000000001000030788&livemode=1&stbId=yu&mode=1&
+#EXTINF:-1 group-title="02 卫视",天津卫视 [19]
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=5000000004000006827&livemode=1&stbId=yu&mode=1&
+#EXTINF:-1 group-title="02 卫视",天津卫视 [20]
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=1000000001000000831&livemode=1&stbId=yu&mode=1&
+#EXTINF:-1 group-title="02 卫视",重庆卫视 [01]
+http://bobohome.ignorelist.com:20247/migu?id=738910914
+#EXTINF:-1 group-title="02 卫视",重庆卫视 [02]
+http://xch819.cn:7788/738910914
+#EXTINF:-1 group-title="02 卫视",重庆卫视 [03]
+http://mg.cttv.vip/738910914
+#EXTINF:-1 group-title="02 卫视",重庆卫视 [04]
+http://175.24.134.198:1234/738910914
+#EXTINF:-1 group-title="02 卫视",重庆卫视 [05]
+https://my9.ltd/tv/migu/?pid=738910914
+#EXTINF:-1 group-title="02 卫视",重庆卫视 [06]
+http://38.75.136.137:98/gslb/dsdqpub/cqwshd.m3u8?auth=testpub
+#EXTINF:-1 group-title="02 卫视",重庆卫视 [07]
+http://38.75.136.137:98/gslb/dsdqca/cqwshd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="02 卫视",重庆卫视 [08]
+http://120.76.248.139/live/bfgd/4200000107.m3u8
+#EXTINF:-1 group-title="02 卫视",重庆卫视 [09]
+http://107.150.60.122/live/cqwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",重庆卫视 [10]
+http://192.151.150.154/live/cqwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",重庆卫视 [11]
+http://198.204.228.26/live/cqwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",重庆卫视 [12]
+http://by4.nty.tv189.cn/live/tm-xpcqws-4000k.m3u8
+#EXTINF:-1 group-title="02 卫视",重庆卫视 [13]
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CHONGQING-HQ/G_CHONGQING-HQ.m3u8
+#EXTINF:-1 group-title="02 卫视",重庆卫视 [14]
+http://111.29.9.33:6610/000000001000/1000000001000001096/index.m3u8?channel-id=bestzb&Contentid=1000000001000001096&livemode=1&stbId=3
+#EXTINF:-1 group-title="02 卫视",重庆卫视 [15]
+http://120.87.19.109:80/PLTV/88888973/224/3221225671/10000100000000060000000000331497_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xlXd/gsgx/ywYh9kFCQzR+QWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="02 卫视",重庆卫视 [16]
+http://120.87.19.109:80/PLTV/88888973/224/3221225757/10000100000000060000000000334621_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3x1K8cdyBFgkIqO+PYXMTCFgWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="02 卫视",重庆卫视 [17]
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226680/1.m3u8
+#EXTINF:-1 group-title="02 卫视",重庆卫视 [18]
+http://k.061899.xyz/k.php?id=cqws
+#EXTINF:-1 group-title="02 卫视",重庆卫视 [19]
+https://iptv.raind.fun/738910914
+#EXTINF:-1 group-title="02 卫视",江西卫视 [01]
+http://bobohome.ignorelist.com:20247/migu?id=783847495
+#EXTINF:-1 group-title="02 卫视",江西卫视 [02]
+http://xch819.cn:7788/783847495
+#EXTINF:-1 group-title="02 卫视",江西卫视 [03]
+http://mg.cttv.vip/783847495
+#EXTINF:-1 group-title="02 卫视",江西卫视 [04]
+http://175.24.134.198:1234/783847495
+#EXTINF:-1 group-title="02 卫视",江西卫视 [05]
+https://my9.ltd/tv/migu/?pid=783847495
+#EXTINF:-1 group-title="02 卫视",江西卫视 [06]
+http://38.75.136.137:98/gslb/dsdqpub/jxwshd.m3u8?auth=testpub
+#EXTINF:-1 group-title="02 卫视",江西卫视 [07]
+http://120.76.248.139/live/bfgd/4200000098.m3u8
+#EXTINF:-1 group-title="02 卫视",江西卫视 [08]
+http://107.150.60.122/live/jxwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",江西卫视 [09]
+http://192.151.150.154/live/jxwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",江西卫视 [10]
+http://198.204.228.26/live/jxwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",江西卫视 [11]
+http://by4.nty.tv189.cn/live/tm-ysjxws-4000k.m3u8
+#EXTINF:-1 group-title="02 卫视",江西卫视 [12]
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGXI-HQ/G_JIANGXI-HQ.m3u8
+#EXTINF:-1 group-title="02 卫视",江西卫视 [13]
+http://111.29.9.33:6610/000000001000/1000000001000013731/index.m3u8?channel-id=bestzb&Contentid=1000000001000013731&livemode=1&stbId=3
+#EXTINF:-1 group-title="02 卫视",江西卫视 [14]
+http://120.87.19.109:80/PLTV/88888973/224/3221225691/10000100000000060000000000333873_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xlRfN+T7voydYQ0N1CpIuZwWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="02 卫视",江西卫视 [15]
+http://120.87.19.109:80/PLTV/88888973/224/3221226626/10000100000000060000000001621396_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xT2Y1TYDMKm/qeSvE9W1eEAWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="02 卫视",江西卫视 [16]
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226726/1.m3u8
+#EXTINF:-1 group-title="02 卫视",江西卫视 [17]
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226682/1.m3u8
+#EXTINF:-1 group-title="02 卫视",江西卫视 [18]
+http://k.061899.xyz/k.php?id=jxws
+#EXTINF:-1 group-title="02 卫视",江西卫视 [19]
+https://iptv.raind.fun/783847495
+#EXTINF:-1 group-title="02 卫视",东南卫视 [01]
+http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
+#EXTINF:-1 group-title="02 卫视",河北卫视 [01]
+http://bobohome.ignorelist.com:20247/migu?id=962042070
+#EXTINF:-1 group-title="02 卫视",河北卫视 [02]
+http://xch819.cn:7788/962042070
+#EXTINF:-1 group-title="02 卫视",河北卫视 [03]
+http://mg.cttv.vip/962042070
+#EXTINF:-1 group-title="02 卫视",河北卫视 [04]
+http://175.24.134.198:1234/962042070
+#EXTINF:-1 group-title="02 卫视",河北卫视 [05]
+https://my9.ltd/tv/migu/?pid=962042070
+#EXTINF:-1 group-title="02 卫视",河北卫视 [06]
+http://38.75.136.137:98/gslb/dsdqpub/hewshd.m3u8?auth=testpub
+#EXTINF:-1 group-title="02 卫视",河北卫视 [07]
+http://120.76.248.139/live/bfgd/4200000108.m3u8
+#EXTINF:-1 group-title="02 卫视",河北卫视 [08]
+http://107.150.60.122/live/hewshd.m3u8
+#EXTINF:-1 group-title="02 卫视",河北卫视 [09]
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEBEI-HQ/G_HEBEI-HQ.m3u8
+#EXTINF:-1 group-title="02 卫视",河北卫视 [10]
+http://111.29.9.33:6610/000000001000/1000000002000017118/index.m3u8?channel-id=bestzb&Contentid=1000000002000017118&livemode=1&stbId=3
+#EXTINF:-1 group-title="02 卫视",河北卫视 [11]
+http://120.87.19.109:80/PLTV/88888973/224/3221225672/10000100000000060000000000331498_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xFACtHIE0oOjFeUJRrFROpwWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="02 卫视",河北卫视 [12]
+http://120.87.19.109:80/PLTV/88888973/224/3221226622/10000100000000060000000001621395_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xh3aXm/MoQR7jifa79e4rnAWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="02 卫视",河北卫视 [13]
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226684/1.m3u8
+#EXTINF:-1 group-title="02 卫视",河北卫视 [14]
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226665/1.m3u8
+#EXTINF:-1 group-title="02 卫视",河北卫视 [15]
+http://k.061899.xyz/k.php?id=hbws
+#EXTINF:-1 group-title="02 卫视",河北卫视 [16]
+https://iptv.raind.fun/962042070
+#EXTINF:-1 group-title="02 卫视",河北卫视 [17]
+http://192.151.150.154/live/hewshd.m3u8
+#EXTINF:-1 group-title="02 卫视",河北卫视 [18]
+http://198.204.228.26/live/hewshd.m3u8
+#EXTINF:-1 group-title="02 卫视",河北卫视 [19]
+http://bztv.tvbus.cc:8081/cdnlive/hews.m3u8
+#EXTINF:-1 group-title="02 卫视",云南卫视 [01]
+http://38.75.136.137:98/gslb/dsdqpub/ynwshd.m3u8?auth=testpub
+#EXTINF:-1 group-title="02 卫视",云南卫视 [02]
+http://120.76.248.139/live/bfgd/4200000482.m3u8
+#EXTINF:-1 group-title="02 卫视",云南卫视 [03]
+http://107.150.60.122/live/ynwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",云南卫视 [04]
+http://192.151.150.154/live/ynwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",云南卫视 [05]
+http://198.204.228.26/live/ynwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",云南卫视 [06]
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YUNNAN-HQ/G_YUNNAN-HQ.m3u8
+#EXTINF:-1 group-title="02 卫视",云南卫视 [07]
+http://111.29.9.33:6610/000000001000/1000000002000024694/index.m3u8?channel-id=bestzb&Contentid=1000000002000024694&livemode=1&stbId=3
+#EXTINF:-1 group-title="02 卫视",云南卫视 [08]
+http://120.87.19.109:80/PLTV/88888973/224/3221225670/10000100000000060000000000331495_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xCUUur6owkxcEYsCD4MlRbwWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="02 卫视",云南卫视 [09]
+http://120.87.19.109:80/PLTV/88888973/224/3221226650/10000100000000060000000002070296_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xIxhKhtK+osCA8/Qh6Ux52gWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="02 卫视",云南卫视 [10]
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226709/1.m3u8
+#EXTINF:-1 group-title="02 卫视",云南卫视 [11]
+http://k.061899.xyz/k.php?id=ynws
+#EXTINF:-1 group-title="02 卫视",云南卫视 [12]
+http://bztv.tvbus.cc:8081/cdnlive/ynws.m3u8
+#EXTINF:-1 group-title="02 卫视",云南卫视 [13]
+https://iptv.raind.fun/relay/ysp-ynws.m3u8
+#EXTINF:-1 group-title="02 卫视",云南卫视 [14]
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708863.m3u8
+#EXTINF:-1 group-title="02 卫视",云南卫视 [15]
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=5000000011000031120&livemode=1&stbId=yu&mode=1&
+#EXTINF:-1 group-title="02 卫视",云南卫视 [16]
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=bestzb&Contentid=5000000006000040019&livemode=1&stbId=yu&mode=1&
+#EXTINF:-1 group-title="02 卫视",云南卫视 [17]
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=ystenlive&Contentid=1000000002000024694&livemode=1&stbId=yu&mode=1&
+#EXTINF:-1 group-title="02 卫视",云南卫视 [18]
+http://111.29.9.37:6610/000000001000/1000000002000024694/index.m3u8?stbId=3&livemode=1&IASHttpSessionId=OTT
+#EXTINF:-1 group-title="02 卫视",云南卫视 [19]
+http://112.123.243.37:50085/tsfile/live/0117_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="02 卫视",贵州卫视 [01]
+http://38.75.136.137:98/gslb/dsdqpub/gzwshd.m3u8?auth=testpub
+#EXTINF:-1 group-title="02 卫视",贵州卫视 [02]
+http://120.76.248.139/live/bfgd/4200000101.m3u8
+#EXTINF:-1 group-title="02 卫视",贵州卫视 [03]
+http://107.150.60.122/live/gzwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",贵州卫视 [04]
+http://192.151.150.154/live/gzwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",贵州卫视 [05]
+http://198.204.228.26/live/gzwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",贵州卫视 [06]
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUIZHOU-HQ/G_GUIZHOU-HQ.m3u8
+#EXTINF:-1 group-title="02 卫视",贵州卫视 [07]
+http://111.29.9.33:6610/000000001000/1000000002000003169/index.m3u8?channel-id=bestzb&Contentid=1000000002000003169&livemode=1&stbId=3
+#EXTINF:-1 group-title="02 卫视",贵州卫视 [08]
+http://120.87.19.109:80/PLTV/88888973/224/3221225667/10000100000000060000000000331358_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xTiTeaOTYOf/VDnlCMyAwWwWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="02 卫视",贵州卫视 [09]
+http://120.87.19.109:80/PLTV/88888973/224/3221226123/10000100000000060000000001056887_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3x4WIasRb1QkepmYXgLRVmUgWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="02 卫视",贵州卫视 [10]
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226672/1.m3u8
+#EXTINF:-1 group-title="02 卫视",贵州卫视 [11]
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226676/1.m3u8
+#EXTINF:-1 group-title="02 卫视",贵州卫视 [12]
+http://k.061899.xyz/k.php?id=gzws
+#EXTINF:-1 group-title="02 卫视",贵州卫视 [13]
+http://bztv.tvbus.cc:8081/cdnlive/gzws.m3u8
+#EXTINF:-1 group-title="02 卫视",贵州卫视 [14]
+https://iptv.raind.fun/relay/ysp-gzhws.m3u8
+#EXTINF:-1 group-title="02 卫视",贵州卫视 [15]
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708850.m3u8
+#EXTINF:-1 group-title="02 卫视",贵州卫视 [16]
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=5000000004000025843&livemode=1&stbId=yu&mode=1&
+#EXTINF:-1 group-title="02 卫视",贵州卫视 [17]
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=ystenlive&Contentid=1000000002000003169&livemode=1&stbId=yu&mode=1&
+#EXTINF:-1 group-title="02 卫视",贵州卫视 [18]
+http://111.29.9.44:6610/000000001000/5000000004000025843/index.m3u8?channel-id=bestzb&Contentid=5000000004000025843&livemode=1&stbId=3
+#EXTINF:-1 group-title="02 卫视",贵州卫视 [19]
+http://221.7.175.154:8445/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="02 卫视",陕西卫视 [01]
+http://bobohome.ignorelist.com:20247/migu?id=738910838
+#EXTINF:-1 group-title="02 卫视",陕西卫视 [02]
+http://xch819.cn:7788/738910838
+#EXTINF:-1 group-title="02 卫视",陕西卫视 [03]
+http://175.24.134.198:1234/738910838
+#EXTINF:-1 group-title="02 卫视",陕西卫视 [04]
+https://my9.ltd/tv/migu/?pid=738910838
+#EXTINF:-1 group-title="02 卫视",陕西卫视 [05]
+http://38.75.136.137:98/gslb/dsdqpub/snwshd.m3u8?auth=testpub
+#EXTINF:-1 group-title="02 卫视",陕西卫视 [06]
+http://120.76.248.139/live/bfgd/4200000512.m3u8
+#EXTINF:-1 group-title="02 卫视",陕西卫视 [07]
+http://107.150.60.122/live/snwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",陕西卫视 [08]
+http://192.151.150.154/live/snwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",陕西卫视 [09]
+http://198.204.228.26/live/snwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",陕西卫视 [10]
+http://by4.nty.tv189.cn/live/tm-yssxws-4000k.m3u8
+#EXTINF:-1 group-title="02 卫视",陕西卫视 [11]
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANXI-HQ/G_SHANXI-HQ.m3u8
+#EXTINF:-1 group-title="02 卫视",陕西卫视 [12]
+http://120.87.19.109:80/PLTV/88888973/224/3221225676/10000100000000060000000000332980_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xzJM2+Qghjm1g0MzLPrPWywWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="02 卫视",陕西卫视 [13]
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226707/1.m3u8
+#EXTINF:-1 group-title="02 卫视",陕西卫视 [14]
+http://k.061899.xyz/k.php?id=sxws
+#EXTINF:-1 group-title="02 卫视",陕西卫视 [15]
+http://mg.cttv.vip/738910838
+#EXTINF:-1 group-title="02 卫视",陕西卫视 [16]
+https://iptv.raind.fun/738910838
+#EXTINF:-1 group-title="02 卫视",陕西卫视 [17]
+http://bztv.tvbus.cc:8081/cdnlive/snws.m3u8
+#EXTINF:-1 group-title="02 卫视",陕西卫视 [18]
+https://iptv.raind.fun/relay/ysp-shanxiws.m3u8
+#EXTINF:-1 group-title="02 卫视",陕西卫视 [19]
+http://8.137.121.66:20241/738910838
+#EXTINF:-1 group-title="02 卫视",广西卫视 [01]
+http://38.75.136.137:98/gslb/dsdqpub/gxwshd.m3u8?auth=testpub
+#EXTINF:-1 group-title="02 卫视",广西卫视 [02]
+http://38.75.136.137:98/gslb/dsdqca/gxwshd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="02 卫视",广西卫视 [03]
+http://120.76.248.139/live/bfgd/4200000116.m3u8
+#EXTINF:-1 group-title="02 卫视",广西卫视 [04]
+http://107.150.60.122/live/gxwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",广西卫视 [05]
+http://192.151.150.154/live/gxwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",广西卫视 [06]
+http://198.204.228.26/live/gxwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",广西卫视 [07]
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGXI-HQ/G_GUANGXI-HQ.m3u8
+#EXTINF:-1 group-title="02 卫视",广西卫视 [08]
+http://111.29.9.33:6610/000000001000/1000000002000019837/index.m3u8?channel-id=bestzb&Contentid=1000000002000019837&livemode=1&stbId=3
+#EXTINF:-1 group-title="02 卫视",广西卫视 [09]
+http://120.87.19.109:80/PLTV/88888973/224/3221225675/10000100000000060000000000332978_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xhrOmcPk9sH9FX/hd6m3omgWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="02 卫视",广西卫视 [10]
+http://120.87.19.109:80/PLTV/88888973/224/3221226355/10000100000000060000000001481217_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xEVPi1oYRiQCfdkbphB8r9gWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="02 卫视",广西卫视 [11]
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226681/1.m3u8
+#EXTINF:-1 group-title="02 卫视",广西卫视 [12]
+http://k.061899.xyz/k.php?id=gxws
+#EXTINF:-1 group-title="02 卫视",广西卫视 [13]
+http://bztv.tvbus.cc:8081/cdnlive/gxws.m3u8
+#EXTINF:-1 group-title="02 卫视",广西卫视 [14]
+https://iptv.raind.fun/relay/ysp-gxws.m3u8
+#EXTINF:-1 group-title="02 卫视",广西卫视 [15]
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708864.m3u8
+#EXTINF:-1 group-title="02 卫视",广西卫视 [16]
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=5000000011000031118&livemode=1&stbId=yu&mode=1&
+#EXTINF:-1 group-title="02 卫视",广西卫视 [17]
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=bestzb&Contentid=5000000006000040014&livemode=1&stbId=yu&mode=1&
+#EXTINF:-1 group-title="02 卫视",广西卫视 [18]
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=ystenlive&Contentid=1000000002000019837&livemode=1&stbId=yu&mode=1&
+#EXTINF:-1 group-title="02 卫视",广西卫视 [19]
+http://111.29.9.37:6610/000000001000/1000000002000019837/index.m3u8?stbId=3&livemode=1&IASHttpSessionId=OTT
+#EXTINF:-1 group-title="02 卫视",山西卫视 [01]
+http://38.75.136.137:98/gslb/dsdqpub/sxwshd.m3u8?auth=testpub
+#EXTINF:-1 group-title="02 卫视",山西卫视 [02]
+http://120.76.248.139/live/bfgd/4200000109.m3u8
+#EXTINF:-1 group-title="02 卫视",山西卫视 [03]
+http://107.150.60.122/live/sxwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",山西卫视 [04]
+http://192.151.150.154/live/sxwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",山西卫视 [05]
+http://198.204.228.26/live/sxwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",山西卫视 [06]
+http://120.87.19.109:80/PLTV/88888973/224/3221225677/10000100000000060000000000332983_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xr2uxdyqzJKrAgGuP3tHlCQWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="02 卫视",山西卫视 [07]
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226704/1.m3u8
+#EXTINF:-1 group-title="02 卫视",山西卫视 [08]
+http://k.061899.xyz/k.php?id=sxiws
+#EXTINF:-1 group-title="02 卫视",山西卫视 [09]
+http://bztv.tvbus.cc:8081/cdnlive/sxws.m3u8
+#EXTINF:-1 group-title="02 卫视",山西卫视 [10]
+https://iptv.raind.fun/relay/ysp-shanxiws2.m3u8
+#EXTINF:-1 group-title="02 卫视",山西卫视 [11]
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708874.m3u8
+#EXTINF:-1 group-title="02 卫视",山西卫视 [12]
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=5000000006000040023&livemode=1&stbId=yu&mode=1&
+#EXTINF:-1 group-title="02 卫视",山西卫视 [13]
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=1000000002000021220&livemode=1&stbId=yu&mode=1&
+#EXTINF:-1 group-title="02 卫视",山西卫视 [14]
+http://221.7.175.154:8445/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="02 卫视",山西卫视 [15]
+http://123.160.173.129:85/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="02 卫视",山西卫视 [16]
+http://112.123.243.37:50085/tsfile/live/0120_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="02 卫视",山西卫视 [17]
+http://101.66.198.77:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="02 卫视",山西卫视 [18]
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sxwshd
+#EXTINF:-1 group-title="02 卫视",山西卫视 [19]
+http://124.90.45.52:9901/tsfile/live/0112_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="02 卫视",吉林卫视 [01]
+http://bobohome.ignorelist.com:20247/migu?id=947472500
+#EXTINF:-1 group-title="02 卫视",吉林卫视 [02]
+http://xch819.cn:7788/947472500
+#EXTINF:-1 group-title="02 卫视",吉林卫视 [03]
+http://mg.cttv.vip/947472500
+#EXTINF:-1 group-title="02 卫视",吉林卫视 [04]
+http://175.24.134.198:1234/947472500
+#EXTINF:-1 group-title="02 卫视",吉林卫视 [05]
+https://my9.ltd/tv/migu/?pid=947472500
+#EXTINF:-1 group-title="02 卫视",吉林卫视 [06]
+http://38.75.136.137:98/gslb/dsdqpub/jlwshd.m3u8?auth=testpub
+#EXTINF:-1 group-title="02 卫视",吉林卫视 [07]
+http://120.76.248.139/live/bfgd/4200000097.m3u8
+#EXTINF:-1 group-title="02 卫视",吉林卫视 [08]
+http://107.150.60.122/live/jlwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",吉林卫视 [09]
+http://by4.nty.tv189.cn/live/tm-ysjlws-4000k.m3u8
+#EXTINF:-1 group-title="02 卫视",吉林卫视 [10]
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8
+#EXTINF:-1 group-title="02 卫视",吉林卫视 [11]
+http://111.29.9.33:6610/000000001000/5000000011000031117/index.m3u8?channel-id=bestzb&Contentid=5000000011000031117&livemode=1&stbId=3
+#EXTINF:-1 group-title="02 卫视",吉林卫视 [12]
+http://120.87.19.109:80/PLTV/88888973/224/3221225674/10000100000000060000000000332979_0.smil/01.m3u8?fmt=ts2hls,143,01.m3u8&accountinfo=Wti4h1vlszvIgmJ2Rn+JT30YqhIlb959YafU65xwPQuFI6KpBBcFipVQNWSpm9U4cljBwkAKGt2Lq1W8IgjWjgzcX+uhk0/ut3dCvLMCowlRHwkVPjoWMuqlDMFuqCEI:20181110091937,END&GuardEncType=8601
+#EXTINF:-1 group-title="02 卫视",吉林卫视 [13]
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226671/1.m3u8
+#EXTINF:-1 group-title="02 卫视",吉林卫视 [14]
+http://k.061899.xyz/k.php?id=jlws
+#EXTINF:-1 group-title="02 卫视",吉林卫视 [15]
+https://iptv.raind.fun/947472500
+#EXTINF:-1 group-title="02 卫视",吉林卫视 [16]
+http://192.151.150.154/live/jlwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",吉林卫视 [17]
+http://198.204.228.26/live/jlwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",吉林卫视 [18]
+http://bztv.tvbus.cc:8081/cdnlive/jlws.m3u8
+#EXTINF:-1 group-title="02 卫视",吉林卫视 [19]
+https://iptv.raind.fun/relay/ysp-jlws.m3u8
+#EXTINF:-1 group-title="02 卫视",黑龙江卫视 [01]
+http://bobohome.ignorelist.com:20247/migu?id=738906901
+#EXTINF:-1 group-title="02 卫视",黑龙江卫视 [02]
+http://xch819.cn:7788/738906901
+#EXTINF:-1 group-title="02 卫视",黑龙江卫视 [03]
+http://mg.cttv.vip/738906901
+#EXTINF:-1 group-title="02 卫视",黑龙江卫视 [04]
+http://175.24.134.198:1234/738906901
+#EXTINF:-1 group-title="02 卫视",黑龙江卫视 [05]
+http://38.75.136.137:98/gslb/dsdqpub/hljwshd.m3u8?auth=testpub
+#EXTINF:-1 group-title="02 卫视",黑龙江卫视 [06]
+http://120.76.248.139/live/bfgd/4200000095.m3u8
+#EXTINF:-1 group-title="02 卫视",黑龙江卫视 [07]
+http://107.150.60.122/live/hljwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",黑龙江卫视 [08]
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8
+#EXTINF:-1 group-title="02 卫视",黑龙江卫视 [09]
+http://111.29.9.33:6610/000000001000/1000000001000001925/index.m3u8?channel-id=bestzb&Contentid=1000000001000001925&livemode=1&stbId=3
+#EXTINF:-1 group-title="02 卫视",黑龙江卫视 [10]
+http://120.87.19.109:80/PLTV/88888973/224/3221225666/10000100000000060000000000331336_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3x3BM0Zuhgycqrr53ljOV9UAWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="02 卫视",黑龙江卫视 [11]
+http://120.87.19.109:80/PLTV/88888973/224/3221225711/10000100000000060000000000334653_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xyMbLcpI50fW/ERH0T+pCnQWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="02 卫视",黑龙江卫视 [12]
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226716/1.m3u8
+#EXTINF:-1 group-title="02 卫视",黑龙江卫视 [13]
+http://k.061899.xyz/k.php?id=hljws
+#EXTINF:-1 group-title="02 卫视",黑龙江卫视 [14]
+http://192.151.150.154/live/hljwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",黑龙江卫视 [15]
+http://198.204.228.26/live/hljwshd.m3u8
+#EXTINF:-1 group-title="02 卫视",黑龙江卫视 [16]
+http://bztv.tvbus.cc:8081/cdnlive/hljws.m3u8
+#EXTINF:-1 group-title="02 卫视",黑龙江卫视 [17]
+https://iptv.raind.fun/relay/ysp-hljws.m3u8
+#EXTINF:-1 group-title="02 卫视",黑龙江卫视 [18]
+http://8.137.121.66:20241/738906901
+#EXTINF:-1 group-title="02 卫视",黑龙江卫视 [19]
+http://mg.cttv.vip/migu.php?pid=738906901
+#EXTINF:-1 group-title="02 卫视",内蒙古卫视 [01]
+http://38.75.136.137:98/gslb/dsdqpub/nmgws.m3u8?auth=testpub
+#EXTINF:-1 group-title="02 卫视",内蒙古卫视 [02]
+http://107.150.60.122/live/nmgws.m3u8
+#EXTINF:-1 group-title="02 卫视",内蒙古卫视 [03]
+http://192.151.150.154/live/nmgws.m3u8
+#EXTINF:-1 group-title="02 卫视",内蒙古卫视 [04]
+http://198.204.228.26/live/nmgws.m3u8
+#EXTINF:-1 group-title="02 卫视",内蒙古卫视 [05]
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NEIMENGGU/G_NEIMENGGU.m3u8
+#EXTINF:-1 group-title="02 卫视",内蒙古卫视 [06]
+http://120.87.19.109:80/PLTV/88888973/224/3221225678/10000100000000060000000000332984_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=qL9TLkIYsZmx/OPSOG6mNAvyKOCScAe4hrX9Vo6puxGXw3qZ5Pmje9vqMpXjLeht0QDDT6IKU9j92Y9VVzXnz1yKE+1kYZFvmxPE4nzwhgNRWqllde8M+W2FitdYPD0p:20200814173311,END&GuardEncType=8601
+#EXTINF:-1 group-title="02 卫视",内蒙古卫视 [07]
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226685/1.m3u8
+#EXTINF:-1 group-title="02 卫视",内蒙古卫视 [08]
+http://k.061899.xyz/k.php?id=nmgws
+#EXTINF:-1 group-title="02 卫视",内蒙古卫视 [09]
+http://bztv.tvbus.cc:8081/cdnlive/nmgws.m3u8
+#EXTINF:-1 group-title="02 卫视",内蒙古卫视 [10]
+https://iptv.raind.fun/relay/ysp-nmgws.m3u8
+#EXTINF:-1 group-title="02 卫视",内蒙古卫视 [11]
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708827.m3u8
+#EXTINF:-1 group-title="02 卫视",内蒙古卫视 [12]
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=1000000002000014080&livemode=1&stbId=yu&mode=1&
+#EXTINF:-1 group-title="02 卫视",内蒙古卫视 [13]
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=7331079758781182663&livemode=1&stbId=yu&mode=1&
+#EXTINF:-1 group-title="02 卫视",内蒙古卫视 [14]
+http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
+#EXTINF:-1 group-title="02 卫视",内蒙古卫视 [15]
+http://222.71.55.147:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="02 卫视",内蒙古卫视 [16]
+http://222.71.55.147:85/tsfile/live/0109_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="02 卫视",内蒙古卫视 [17]
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nmgws
+#EXTINF:-1 group-title="02 卫视",内蒙古卫视 [18]
+http://hns.7159287.xyz:8767/nmgws.m3u8
+#EXTINF:-1 group-title="02 卫视",内蒙古卫视 [19]
+http://153.0.171.163:9901/tsfile/live/1044_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="02 卫视",甘肃卫视 [01]
+http://38.75.136.137:98/gslb/dsdqpub/gswshd.m3u8?auth=testpub
+#EXTINF:-1 group-title="02 卫视",甘肃卫视 [02]
+http://120.76.248.139/live/bfgd/4200000119.m3u8
+#EXTINF:-1 group-title="02 卫视",甘肃卫视 [03]
+http://107.150.60.122/live/gswshd.m3u8
+#EXTINF:-1 group-title="02 卫视",甘肃卫视 [04]
+http://192.151.150.154/live/gswshd.m3u8
+#EXTINF:-1 group-title="02 卫视",甘肃卫视 [05]
+http://198.204.228.26/live/gswshd.m3u8
+#EXTINF:-1 group-title="02 卫视",甘肃卫视 [06]
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GANSU-HQ/G_GANSU-HQ.m3u8
+#EXTINF:-1 group-title="02 卫视",甘肃卫视 [07]
+http://111.29.9.33:6610/000000001000/1000000002000017827/index.m3u8?channel-id=bestzb&Contentid=1000000002000017827&livemode=1&stbId=3
+#EXTINF:-1 group-title="02 卫视",甘肃卫视 [08]
+http://120.87.19.109:80/PLTV/88888973/224/3221225695/10000100000000060000000000334037_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3x6oOfxgZ3OwdCaAu5xc9m3gWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="02 卫视",甘肃卫视 [09]
+http://120.87.19.109:80/PLTV/88888973/224/3221226656/10000100000000060000000002070300_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xOGbrDoe2uwI0aAGEz9PeWQWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="02 卫视",甘肃卫视 [10]
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226662/1.m3u8
+#EXTINF:-1 group-title="02 卫视",甘肃卫视 [11]
+http://k.061899.xyz/k.php?id=gsws
+#EXTINF:-1 group-title="02 卫视",甘肃卫视 [12]
+http://bztv.tvbus.cc:8081/cdnlive/gsws.m3u8
+#EXTINF:-1 group-title="02 卫视",甘肃卫视 [13]
+http://by4.nty.tv189.cn/tm-dxgsws-4000k.m3u8
+#EXTINF:-1 group-title="02 卫视",甘肃卫视 [14]
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=5000000011000031121&livemode=1&stbId=yu&mode=1&
+#EXTINF:-1 group-title="02 卫视",甘肃卫视 [15]
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=1000000002000017827&livemode=1&stbId=yu&mode=1&
+#EXTINF:-1 group-title="02 卫视",甘肃卫视 [16]
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=bestzb&Contentid=5000000006000040021&livemode=1&stbId=yu&mode=1&
+#EXTINF:-1 group-title="02 卫视",甘肃卫视 [17]
+http://111.29.9.37:6610/000000001000/1000000002000017827/index.m3u8?stbId=3&livemode=1&IASHttpSessionId=OTT
+#EXTINF:-1 group-title="02 卫视",甘肃卫视 [18]
+http://112.123.243.37:50085/tsfile/live/0123_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="02 卫视",甘肃卫视 [19]
+http://61.145.188.90:50055/udp/239.77.0.189:5146
+#EXTINF:-1 group-title="02 卫视",甘肃卫视 [20]
+http://223.166.245.157:13001/gsws.m3u8
+#EXTINF:-1 group-title="02 卫视",新疆卫视 [01]
+http://38.75.136.137:98/gslb/dsdqpub/xjws.m3u8?auth=testpub
+#EXTINF:-1 group-title="02 卫视",新疆卫视 [02]
+http://107.150.60.122/live/xjws.m3u8
+#EXTINF:-1 group-title="02 卫视",新疆卫视 [03]
+http://192.151.150.154/live/xjws.m3u8
+#EXTINF:-1 group-title="02 卫视",新疆卫视 [04]
+http://198.204.228.26/live/xjws.m3u8
+#EXTINF:-1 group-title="02 卫视",新疆卫视 [05]
+http://by4.nty.tv189.cn/live/tm-dxxjws-4000k.m3u8
+#EXTINF:-1 group-title="02 卫视",新疆卫视 [06]
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XINJIANG/G_XINJIANG.m3u8
+#EXTINF:-1 group-title="02 卫视",新疆卫视 [07]
+http://111.29.9.33:6610/000000001000/1000000002000029441/index.m3u8?channel-id=bestzb&Contentid=1000000002000029441&livemode=1&stbId=3
+#EXTINF:-1 group-title="02 卫视",新疆卫视 [08]
+http://120.87.19.109:80/PLTV/88888973/224/3221225694/10000100000000060000000000334004_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xJW78JWeBfjEDhNyMtFBNWAWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="02 卫视",新疆卫视 [09]
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226700/1.m3u8
+#EXTINF:-1 group-title="02 卫视",新疆卫视 [10]
+http://k.061899.xyz/k.php?id=xjws
+#EXTINF:-1 group-title="02 卫视",新疆卫视 [11]
+http://bztv.tvbus.cc:8081/cdnlive/xjws.m3u8
+#EXTINF:-1 group-title="02 卫视",新疆卫视 [12]
+https://iptv.raind.fun/relay/ysp-xjws.m3u8
+#EXTINF:-1 group-title="02 卫视",新疆卫视 [13]
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=5000000006000040018&livemode=1&stbId=yu&mode=1&
+#EXTINF:-1 group-title="02 卫视",新疆卫视 [14]
+http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=1000000002000029441&livemode=1&stbId=yu&mode=1&
+#EXTINF:-1 group-title="02 卫视",新疆卫视 [15]
+http://112.123.243.37:50085/tsfile/live/0143_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="02 卫视",新疆卫视 [16]
+http://123.160.173.129:85/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="02 卫视",新疆卫视 [17]
+http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="02 卫视",新疆卫视 [18]
+http://120.70.60.179:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="02 卫视",新疆卫视 [19]
+http://222.71.55.147:9901/tsfile/live/0110_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="02 卫视",宁夏卫视 [01]
+http://bobohome.ignorelist.com:20247/migu?id=738910535
+#EXTINF:-1 group-title="02 卫视",宁夏卫视 [02]
+http://xch819.cn:7788/738910535
+#EXTINF:-1 group-title="02 卫视",宁夏卫视 [03]
+http://mg.cttv.vip/738910535
+#EXTINF:-1 group-title="02 卫视",宁夏卫视 [04]
+http://175.24.134.198:1234/738910535
+#EXTINF:-1 group-title="02 卫视",宁夏卫视 [05]
+https://my9.ltd/tv/migu/?pid=738910535
+#EXTINF:-1 group-title="02 卫视",宁夏卫视 [06]
+http://38.75.136.137:98/gslb/dsdqpub/nxws.m3u8?auth=testpub
+#EXTINF:-1 group-title="02 卫视",宁夏卫视 [07]
+http://107.150.60.122/live/nxws.m3u8
+#EXTINF:-1 group-title="02 卫视",宁夏卫视 [08]
+http://192.151.150.154/live/nxws.m3u8
+#EXTINF:-1 group-title="02 卫视",宁夏卫视 [09]
+http://198.204.228.26/live/nxws.m3u8
+#EXTINF:-1 group-title="02 卫视",宁夏卫视 [10]
+http://by4.nty.tv189.cn/tm-ysnxws-4000k.m3u8
+#EXTINF:-1 group-title="02 卫视",宁夏卫视 [11]
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NINGXIA/G_NINGXIA.m3u8
+#EXTINF:-1 group-title="02 卫视",宁夏卫视 [12]
+http://111.29.9.33:6610/000000001000/1000000002000031451/index.m3u8?channel-id=bestzb&Contentid=1000000002000031451&livemode=1&stbId=3
+#EXTINF:-1 group-title="02 卫视",宁夏卫视 [13]
+http://120.87.19.109:80/PLTV/88888973/224/3221225681/10000100000000060000000000332989_0.smil/01.m3u8?fmt=ts2hls,744,01.m3u8&accountinfo=qL9TLkIYsZmx/OPSOG6mNAvyKOCScAe4hrX9Vo6puxGXw3qZ5Pmje9vqMpXjLeht0QDDT6IKU9j92Y9VVzXnz1yKE+1kYZFvmxPE4nzwhgNDoOJGeCpMZ+MZZcRlH37r:20200814173311,END&GuardEncType=8601
+#EXTINF:-1 group-title="02 卫视",宁夏卫视 [14]
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226691/1.m3u8
+#EXTINF:-1 group-title="02 卫视",宁夏卫视 [15]
+http://k.061899.xyz/k.php?id=nxws
+#EXTINF:-1 group-title="02 卫视",宁夏卫视 [16]
+https://iptv.raind.fun/738910535
+#EXTINF:-1 group-title="02 卫视",宁夏卫视 [17]
+http://bztv.tvbus.cc:8081/cdnlive/nxws.m3u8
+#EXTINF:-1 group-title="02 卫视",宁夏卫视 [18]
+https://iptv.raind.fun/relay/ysp-nxws.m3u8
+#EXTINF:-1 group-title="02 卫视",宁夏卫视 [19]
+http://8.137.121.66:20241/738910535
+#EXTINF:-1 group-title="02 卫视",青海卫视 [01]
+http://bobohome.ignorelist.com:20247/migu?id=947472506
+#EXTINF:-1 group-title="02 卫视",青海卫视 [02]
+http://xch819.cn:7788/947472506
+#EXTINF:-1 group-title="02 卫视",青海卫视 [03]
+http://mg.cttv.vip/947472506
+#EXTINF:-1 group-title="02 卫视",青海卫视 [04]
+http://175.24.134.198:1234/947472506
+#EXTINF:-1 group-title="02 卫视",青海卫视 [05]
+https://my9.ltd/tv/migu/?pid=947472506
+#EXTINF:-1 group-title="02 卫视",青海卫视 [06]
+http://38.75.136.137:98/gslb/dsdqpub/qhws.m3u8?auth=testpub
+#EXTINF:-1 group-title="02 卫视",青海卫视 [07]
+http://107.150.60.122/live/qhws.m3u8
+#EXTINF:-1 group-title="02 卫视",青海卫视 [08]
+http://192.151.150.154/live/qhws.m3u8
+#EXTINF:-1 group-title="02 卫视",青海卫视 [09]
+http://198.204.228.26/live/qhws.m3u8
+#EXTINF:-1 group-title="02 卫视",青海卫视 [10]
+http://by4.nty.tv189.cn/live/tm-dxqhaiws-4000k.m3u8
+#EXTINF:-1 group-title="02 卫视",青海卫视 [11]
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_QINGHAI/G_QINGHAI.m3u8
+#EXTINF:-1 group-title="02 卫视",青海卫视 [12]
+http://111.29.9.33:6610/000000001000/1000000002000013359/index.m3u8?channel-id=bestzb&Contentid=1000000002000013359&livemode=1&stbId=3
+#EXTINF:-1 group-title="02 卫视",青海卫视 [13]
+http://120.87.19.109:80/PLTV/88888973/224/3221225679/10000100000000060000000000332986_0.smil/01.m3u8?fmt=ts2hls,744,01.m3u8&accountinfo=qL9TLkIYsZmx/OPSOG6mNAvyKOCScAe4hrX9Vo6puxGXw3qZ5Pmje9vqMpXjLeht0QDDT6IKU9j92Y9VVzXnz1yKE+1kYZFvmxPE4nzwhgPsqKGHMUZT9YJbIjq5Mc1g:20200814173311,END&GuardEncType=8601
+#EXTINF:-1 group-title="02 卫视",青海卫视 [14]
+http://120.87.19.109:80/PLTV/88888973/224/3221226646/10000100000000060000000002016680_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xk45W7ZlhhBWZgDlcayXdkQWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+#EXTINF:-1 group-title="02 卫视",青海卫视 [15]
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226696/1.m3u8
+#EXTINF:-1 group-title="02 卫视",青海卫视 [16]
+http://k.061899.xyz/k.php?id=qhws
+#EXTINF:-1 group-title="02 卫视",青海卫视 [17]
+https://iptv.raind.fun/947472506
+#EXTINF:-1 group-title="02 卫视",青海卫视 [18]
+http://bztv.tvbus.cc:8081/cdnlive/qhws.m3u8
+#EXTINF:-1 group-title="02 卫视",青海卫视 [19]
+https://iptv.raind.fun/relay/ysp-qhws.m3u8
+#EXTINF:-1 group-title="02 卫视",延边卫视 [01]
+https://srs.iyb983.cn:443/video/CYS/index.m3u8
+#EXTINF:-1 group-title="02 卫视",凤凰卫视 [01]
+http://221.7.175.154:8445/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="02 卫视",凤凰卫视 [02]
+http://221.7.175.154:8445/tsfile/live/1020_1.m3u8
+#EXTINF:-1 group-title="02 卫视",凤凰卫视 [03]
+http://xiangxiws.vip:6777/qlw.php?key=qq%E7%BE%A4746405779&id=fhzw
+#EXTINF:-1 group-title="02 卫视",凤凰卫视 [04]
+http://182.135.66.163:18888/rtp/239.94.2.52:5140
+#EXTINF:-1 group-title="02 卫视",凤凰卫视 [05]
+http://182.135.66.163:18888/rtp/239.94.2.51:5140
+#EXTINF:-1 group-title="02 卫视",凤凰卫视 [06]
+http://183.237.95.108:9901/tsfile/live/1103_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="02 卫视",凤凰卫视 [07]
+http://218.13.139.26:9901/tsfile/live/1080_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="02 卫视",凤凰卫视 [08]
+http://31.43.191.125:8080/restream/restream/34629
+#EXTINF:-1 group-title="02 卫视",凤凰卫视 [09]
+http://120.198.95.220:9901/tsfile/live/1036_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="02 卫视",凤凰卫视 [10]
+http://play-flive.ifeng.com/live/06OLEGEGM4G.m3u8
+#EXTINF:-1 group-title="02 卫视",凤凰卫视 [11]
+https://cdn6.cc.cd/163189/fhzw
+#EXTINF:-1 group-title="02 卫视",凤凰卫视 [12]
+http://r.jdshipin.com/cCCzW
+#EXTINF:-1 group-title="02 卫视",凤凰卫视 [13]
+http://aktv.top/AKTV/live/aktv/null-3/AKTV.m3u8
+#EXTINF:-1 group-title="02 卫视",凤凰卫视 [14]
+http://cdn.163189.xyz/live/fhzw/stream.m3u8
+#EXTINF:-1 group-title="02 卫视",凤凰卫视 [15]
+https://cdn.iptv8k.top/dl/jrys.php?id=19&time=20240926215313&ip=111.229.253.40
+#EXTINF:-1 group-title="02 卫视",凤凰卫视 [16]
+https://cdn.163189.xyz/live/fhzw/stream.m3u8
+#EXTINF:-1 group-title="02 卫视",凤凰卫视 [17]
+http://cdn5.1678520.xyz:80/live/live2.1.php?id=fhzw
+#EXTINF:-1 group-title="02 卫视",凤凰卫视 [18]
+http://cdn5.1678520.xyz/live/live2.1.php?id=fhzw
+#EXTINF:-1 group-title="03 地方(浙江)",民生休闲 [01]
+http://ali-xwl.cztv.com/live/channel061080Plxw.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",民生休闲 [02]
+http://ali-m-l.cztv.com/channels/lantian/channel06/1080p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",民生休闲 [03]
+http://hw-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",民生休闲 [04]
+http://yd-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",民生休闲 [05]
+http://hw-m-l.cztv.com/channels/lantian/channel06/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",民生休闲 [06]
+http://yd-m-l.cztv.com/channels/lantian/channel06/360p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",绍兴文化影视 [01]
+http://live.shaoxing.com.cn/video/s10001-sxtv3/index.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",余杭未来E [01]
+http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",余杭综合 [01]
+http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",萧山综合 [01]
+http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",余姚2套 [01]
+http://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",余姚3套 [01]
+http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",余姚姚江文化 [01]
+https://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",余姚新闻综合 [01]
+http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?cWlkPSZzPTg3OWMwYmMyZDMzYTFhZGY3NDQxMjgyYTg1MmUzNTY0JmVzPTE3MDY2Nzc4NzMmdXVpZD0yMjdiY2MzNGNiNGY0MThlYjRiY2IxYzcwNmZjODNkMS02NzQ3NDY2NyZ2PTImYXM9MCZjZG5leF9pZD10eF9waG9uZV9saXZl
+#EXTINF:-1 group-title="03 地方(浙江)",余姚综合 [01]
+https://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",象山新闻综合 [01]
+http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",象山综合 [01]
+http://play-sh13.quklive.com/live/1702360350551252.m3u8?auth_key=2037107484-800189c57a5a44d3b823b60cf84f6756-0-a6f6828a62d5c167cff5e68735fa0d39
+#EXTINF:-1 group-title="03 地方(浙江)",文成2套 [01]
+http://l.cztvcloud.com/channels/lantian/SXwencheng2/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",文成新闻综合 [01]
+http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",永嘉2套 [01]
+http://l.cztvcloud.com/channels/lantian/SXyongjia2/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",永嘉新闻综合 [01]
+http://l.cztvcloud.com/channels/lantian/SXyongjia1/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",洞头综合 [01]
+http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",苍南新闻综合 [01]
+http://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",嘉兴新闻综合 [01]
+http://tvfile.jyrmt.cn:80/nmip-media/channellive/channel104452/playlist.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",平湖文化娱乐 [01]
+http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",平湖新闻综合 [01]
+http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",湖州公共民生 [01]
+http://hzcm-live.media.hugd.com/1e6b554b9ab74513958c0e1ffe664d22/9acaa7634309494cb29a85eb12136607.m3u8?auth_key=2272900830-9a2389b8bf4e49d580d4ad807423d326-0-ea78a5c7a678c436263582d368f5009e
+#EXTINF:-1 group-title="03 地方(浙江)",湖州新闻综合 [01]
+http://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865
+#EXTINF:-1 group-title="03 地方(浙江)",长兴新闻综合 [01]
+http://l.cztvcloud.com/channels/lantian/SXchangxing1/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",上虞3套 [01]
+http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",上虞文化娱乐 [01]
+http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",上虞文化影院 [01]
+http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",上虞综合 [01]
+http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",嵊州2套 [01]
+http://l.cztvcloud.com/channels/lantian/SXshengzhou2/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",嵊州新闻综合 [01]
+http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed
+#EXTINF:-1 group-title="03 地方(浙江)",嵊州新闻综合 [02]
+http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",新昌2套 [01]
+http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",新昌新闻综合 [01]
+https://l.cztvcloud.com/channels/lantian/SXxinchang1/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",新昌生活 [01]
+http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",绍兴公共 [01]
+http://live.shaoxing.com.cn/video/s10001-sxtv2/index.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",绍兴新闻综合 [01]
+http://live.shaoxing.com.cn/video/s10001-sxtv1/index.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",兰溪2套 [01]
+http://l.cztvcloud.com/channels/lantian/SXlanxi2/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",兰溪3套 [01]
+http://l.cztvcloud.com/channels/lantian/SXlanxi3/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",兰溪新闻综合 [01]
+http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",武义3套 [01]
+http://l.cztvcloud.com/channels/lantian/SXwuyi3/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",武义新闻综合 [01]
+http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",开化2套 [01]
+http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",开化新闻综合 [01]
+http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",龙游2套 [01]
+http://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",龙游3套 [01]
+http://l.cztvcloud.com/channels/lantian/SXlongyou3/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",龙游新闻综合 [01]
+http://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8?zzhed
+#EXTINF:-1 group-title="03 地方(浙江)",龙游生活娱乐 [01]
+https://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",嵊泗新闻综合 [01]
+http://l.cztvcloud.com/channels/lantian/SXshengsi1/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",普陀新闻综合 [01]
+http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",温岭2套 [01]
+http://l.cztvcloud.com/channels/lantian/SXwenling2/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",温岭新闻综合 [01]
+http://l.cztvcloud.com/channels/lantian/SXwenling1/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",云和2套 [01]
+http://l.cztvcloud.com/channels/lantian/SXyunhe2/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",云和3套 [01]
+http://l.cztvcloud.com/channels/lantian/SXyunhe3/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",云和新闻综合 [01]
+http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",庆元新闻综合 [01]
+http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?fbl=
+#EXTINF:-1 group-title="03 地方(浙江)",庆元综合 [01]
+http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",松阳2套 [01]
+http://l.cztvcloud.com/channels/lantian/SXsongyang2/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",松阳新闻综合 [01]
+http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",浙江遂昌 [01]
+http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",缙云2套 [01]
+http://l.cztvcloud.com/channels/lantian/SXjinyun2/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",缙云3套 [01]
+http://l.cztvcloud.com/channels/lantian/SXjinyun3/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",缙云新闻综合 [01]
+http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",遂昌综合 [01]
+http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8?zzhed
+#EXTINF:-1 group-title="03 地方(浙江)",青田电视台 [01]
+http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",龙泉综合 [01]
+http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",中国蓝新闻 [01]
+http://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",之江纪录 [01]
+https://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",浙江休闲台 [01]
+http://ali-m-l.cztv.com/channels/lantian/channel006/720p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",浙江公共新闻 [01]
+http://ali-m-l.cztv.com/channels/lantian/channel07/1080p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",浙江国际 [01]
+http://ali-xwl.cztv.com/live/channel101080Plxw.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",浙江少儿 [01]
+http://ali-xwl.cztv.com/live/channel081080Plxw.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",浙江少儿 [02]
+http://ali-xwl.cztv.com/live/channel08720Plxw.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",浙江少儿 [03]
+http://124.90.45.52:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="03 地方(浙江)",浙江少儿 [04]
+https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8?
+#EXTINF:-1 group-title="03 地方(浙江)",浙江少儿 [05]
+https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",浙江教科影视 [01]
+https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",浙江新闻 [01]
+https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",浙江钱江频道 [01]
+http://ali-m-l.cztv.com/channels/lantian/channel02/1080p.m3u8
+#EXTINF:-1 group-title="03 地方(浙江)",钱江都市 [01]
+http://ali-xwl.cztv.com/live/channel021080Plxw.m3u8
+#EXTINF:-1 group-title="04 其他-港台",翡翠台 [01]
+https://cc.123.rr.kg/163189/fct
+#EXTINF:-1 group-title="04 其他-港台",翡翠台 [02]
+https://cdn6.cc.cd/163189/fct
+#EXTINF:-1 group-title="04 其他-港台",翡翠台 [03]
+http://gd.wsd.gd.cn:1698/hls/92/index.m3u8
+#EXTINF:-1 group-title="04 其他-港台",翡翠台 [04]
+http://211.97.63.3:3443/hls/541/index.m3u8
+#EXTINF:-1 group-title="04 其他-港台",翡翠台 [05]
+http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="04 其他-港台",翡翠台 [06]
+https://hrtv.118138.xyz/hr/57-h57-g5Y-w.m3u8
+#EXTINF:-1 group-title="04 其他-港台",翡翠台 [07]
+https://cc.123.rr.kg/163189/hlfct
+#EXTINF:-1 group-title="04 其他-港台",翡翠台 [08]
+https://cdn6.cc.cd/163189/hlfct
+#EXTINF:-1 group-title="04 其他-港台",翡翠台 [09]
+https://cdn3.indevs.in/stream/live/hlt/
+#EXTINF:-1 group-title="04 其他-港台",翡翠台 [10]
+https://cdn3.indevs.in/stream/tvb/fct/
+#EXTINF:-1 group-title="04 其他-港台",翡翠台 [11]
+https://10.fast.hidns.vip/163189/fct/
+#EXTINF:-1 group-title="04 其他-港台",翡翠台 [12]
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476929.m3u8
+#EXTINF:-1 group-title="04 其他-港台",翡翠台 [13]
+https://cdn3.indevs.in/stream/tvb/fct4k/
+#EXTINF:-1 group-title="04 其他-港台",翡翠台 [14]
+http://iptv.4666888.xyz/iptv2A.php?id=24
+#EXTINF:-1 group-title="04 其他-港台",翡翠台 [15]
+http://cc.123.rr.kg/163189/fct
+#EXTINF:-1 group-title="04 其他-港台",翡翠台 [16]
+http://cdn6.123.rr.kg/163189/fct
+#EXTINF:-1 group-title="04 其他-港台",翡翠台 [17]
+https://cdn.qd.je/163189/fct
+#EXTINF:-1 group-title="04 其他-港台",翡翠台 [18]
+http://caonima.898757.xyz/l/HvDtxkzw6ZxnJVlQX0N--WVH-_URUDs3nb_qIa7sgHy2GBvmaWRtX72P08dKrkkc/index.m3u8
+#EXTINF:-1 group-title="04 其他-港台",明珠台 [01]
+https://cdn3.indevs.in/stream/tvb/mzt/
+#EXTINF:-1 group-title="04 其他-港台",明珠台 [02]
+https://10.fast.hidns.vip/163189/mzt/
+#EXTINF:-1 group-title="04 其他-港台",明珠台 [03]
+https://hrtv.118138.xyz/hr/5piO54-g5Y-w.m3u8
+#EXTINF:-1 group-title="04 其他-港台",明珠台 [04]
+http://caonima.898757.xyz/l/fJR3i3ETD3OJLy0h-uM6dxsSZ0jDX-GAvbhC8dDWmUnPGmphyPGYKJY5x64PutSf/index.m3u8
+#EXTINF:-1 group-title="04 其他-港台",明珠台 [05]
+https://cdn3.indevs.in/stream/tvb/mzt/stream_0.php
+#EXTINF:-1 group-title="04 其他-港台",明珠台 [06]
+http://183.62.8.58:50085/tsfile/live/0018_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="04 其他-港台",明珠台 [07]
+http://r.jdshipin.com/ZQ4kN
+#EXTINF:-1 group-title="04 其他-港台",明珠台 [08]
+http://avd.iptviptv.site:9694/hls/103/index.m3u8
+#EXTINF:-1 group-title="04 其他-港台",明珠台 [09]
+http://php.jdshipin.com/TVOD/iptv.php?id=mzt
+#EXTINF:-1 group-title="04 其他-港台",明珠台 [10]
+http://aktv-stream.m16tv.cfd/stream/aktv/null-2/AKTV.m3u8
+#EXTINF:-1 group-title="04 其他-港台",无线新闻台 [01]
+https://cc.123.rr.kg/163189/wxxwt
+#EXTINF:-1 group-title="04 其他-港台",无线新闻台 [02]
+https://cc.123.rr.kg/163189/wxxw
+#EXTINF:-1 group-title="04 其他-港台",无线新闻台 [03]
+https://cdn6.cc.cd/163189/wxxwt
+#EXTINF:-1 group-title="04 其他-港台",无线新闻台 [04]
+https://cdn6.cc.cd/163189/wxxw
+#EXTINF:-1 group-title="04 其他-港台",无线新闻台 [05]
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv
+#EXTINF:-1 group-title="04 其他-港台",无线新闻台 [06]
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476926.m3u8
+#EXTINF:-1 group-title="04 其他-港台",无线新闻台 [07]
+https://cdn.qd.je/163189/wxxw
+#EXTINF:-1 group-title="04 其他-港台",无线新闻台 [08]
+http://cc.123.rr.kg/163189/wxxw
+#EXTINF:-1 group-title="04 其他-港台",无线新闻台 [09]
+http://cc.123.rr.kg/163189/wxxwt
+#EXTINF:-1 group-title="04 其他-港台",无线新闻台 [10]
+http://cdn6.123.rr.kg/163189/wxxw
+#EXTINF:-1 group-title="04 其他-港台",无线新闻台 [11]
+http://cdn6.123.rr.kg/163189/wxxwt
+#EXTINF:-1 group-title="04 其他-港台",无线新闻台 [12]
+http://php.jdshipin.com/TVOD/iptv.php?id=wxxw
+#EXTINF:-1 group-title="04 其他-港台",无线新闻台 [13]
+http://aktv-stream.m16tv.cfd/stream/aktv2/null-1/AKTV.m3u8
+#EXTINF:-1 group-title="04 其他-港台",TVB Plus [01]
+https://cdn3.indevs.in/stream/tvb/tvbp/
+#EXTINF:-1 group-title="04 其他-港台",TVB Plus [02]
+https://10.fast.hidns.vip/163189/tvbp/
+#EXTINF:-1 group-title="04 其他-港台",TVB Plus [03]
+https://smt.1678520.xyz/163189/tvbp
+#EXTINF:-1 group-title="04 其他-港台",TVB Plus [04]
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/tvbp.flv
+#EXTINF:-1 group-title="04 其他-港台",TVB Plus [05]
+http://167.88.62.43:64012/0.ts
+#EXTINF:-1 group-title="04 其他-港台",TVB Plus [06]
+http://caonima.898757.xyz/l/RWJSZyf4gwP8CxgkOT5ledScXtHclUYdygC4cpQWPwJCXznYTSBiAbWGUQCk3IPT/index.m3u8
+#EXTINF:-1 group-title="04 其他-港台",TVB Plus [07]
+http://r.jdshipin.com/Nr5jq
+#EXTINF:-1 group-title="04 其他-港台",TVB Plus [08]
+https://stream1.freetv.fun/tvb-j2-2.ctv
+#EXTINF:-1 group-title="04 其他-港台",TVB Plus [09]
+http://aktv-stream.m16tv.cfd/stream/aktv/tvbplus/AKTV.m3u8
+#EXTINF:-1 group-title="04 其他-港台",TVB星河 [01]
+https://cc.123.rr.kg/163189/tvbxh
+#EXTINF:-1 group-title="04 其他-港台",TVB星河 [02]
+https://cdn6.cc.cd/163189/tvbxh
+#EXTINF:-1 group-title="04 其他-港台",TVB星河 [03]
+https://10.fast.hidns.vip/163189/xinghe/
+#EXTINF:-1 group-title="04 其他-港台",TVB星河 [04]
+https://cdn3.indevs.in/stream/live/tvbxh/
+#EXTINF:-1 group-title="04 其他-港台",TVB星河 [05]
+http://php.jdshipin.com/TVOD/iptv.php?id=xinghe
+#EXTINF:-1 group-title="04 其他-港台",TVB星河 [06]
+https://cdn.qd.je/163189/xinghe
+#EXTINF:-1 group-title="04 其他-港台",TVB星河 [07]
+http://cc.123.rr.kg/163189/tvbxh
+#EXTINF:-1 group-title="04 其他-港台",TVB星河 [08]
+http://r.jdshipin.com/Voac4
+#EXTINF:-1 group-title="04 其他-港台",LIVE三立 [01]
+https://d2jc41c1shgcol.cloudfront.net/live/setnewsrtmp/playlist.m3u8
+#EXTINF:-1 group-title="04 其他-港台",TVBS新闻 [01]
+https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/playlist.m3u8
+#EXTINF:-1 group-title="04 其他-港台",三立新闻 [01]
+https://d2jc41c1shgcol.cloudfront.net/live/iNEWS/playlist.m3u8
+#EXTINF:-1 group-title="04 其他-港台",东森新闻 [01]
+https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8
+#EXTINF:-1 group-title="04 其他-港台",中天新闻 [01]
+https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8
+#EXTINF:-1 group-title="04 其他-港台",中视新闻 [01]
+https://d2jc41c1shgcol.cloudfront.net/live/ctvnewsqt/playlist.m3u8
+#EXTINF:-1 group-title="04 其他-港台",华视新闻 [01]
+https://d2jc41c1shgcol.cloudfront.net/live/ctsnewsqt/playlist.m3u8
+#EXTINF:-1 group-title="04 其他-港台",民视新闻 [01]
+https://d2jc41c1shgcol.cloudfront.net/live/ftvnewsqt/playlist.m3u8
+#EXTINF:-1 group-title="04 其他-港台",澳视卫星 [01]
+http://cdn6.123.rr.kg/163189/as
+#EXTINF:-1 group-title="04 其他-港台",澳视澳门 [01]
+http://cdn6.123.rr.kg/163189/asam
+#EXTINF:-1 group-title="04 其他-港台",澳门综艺 [01]
+http://cdn6.123.rr.kg/163189/amzy
+#EXTINF:-1 group-title="04 其他-港台",纬来体育 [01]
+https://hlsz.yjjcfw.com/live/vl.m3u8?expire=1786948372&sign=2e4a56b89fe644db147552011f972714
+#EXTINF:-1 group-title="04 其他-国际新闻纪录",文旅纪录 [01]
+https://nklive.nbs.cn/hls/9b2005c4-046c-422f-ba45-e6adc4f4de07/index.m3u8
+#EXTINF:-1 group-title="04 其他-国际新闻纪录",Arirang [01]
+https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b3256000_sleng.m3u8
+#EXTINF:-1 group-title="04 其他-国际新闻纪录",BBC News [01]
+https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
+#EXTINF:-1 group-title="04 其他-国际新闻纪录",CCTV+ 1 [01]
+https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8
+#EXTINF:-1 group-title="04 其他-国际新闻纪录",CCTV+ 2 [01]
+https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
+#EXTINF:-1 group-title="04 其他-国际新闻纪录",CGTN [01]
+https://0472.org/hls/cgtn.m3u8
+#EXTINF:-1 group-title="04 其他-国际新闻纪录",CGTN Arabic [01]
+https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8
+#EXTINF:-1 group-title="04 其他-国际新闻纪录",CGTN Documentary [01]
+https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8
+#EXTINF:-1 group-title="04 其他-国际新闻纪录",CGTN Espanol [01]
+https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8
+#EXTINF:-1 group-title="04 其他-国际新闻纪录",CGTN Francais [01]
+https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8
+#EXTINF:-1 group-title="04 其他-国际新闻纪录",CGTN Russian [01]
+https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8
+#EXTINF:-1 group-title="04 其他-国际新闻纪录",CGTN法语 [01]
+http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8
+#EXTINF:-1 group-title="04 其他-国际新闻纪录",CGTN纪录 [01]
+https://0472.org/hls/cgtnd.m3u8
+#EXTINF:-1 group-title="04 其他-国际新闻纪录",CNA [01]
+https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
+#EXTINF:-1 group-title="04 其他-国际新闻纪录",CNN [01]
+https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
+#EXTINF:-1 group-title="04 其他-国际新闻纪录",GB News [01]
+https://rakutenaa-lightning-gbnews-rakuten-ccoa9.amagi.tv/playlist/rakutenAA-lightning-gbnews-rakuten/playlist.m3u8
+#EXTINF:-1 group-title="04 其他-国际新闻纪录",Global News [01]
+https://live.corusdigitaldev.com/groupb/live/3062d0e3-ed4c-4f47-8482-95648250f4b8/live.isml/.m3u8
+#EXTINF:-1 group-title="04 其他-国际新闻纪录",History Hit [01]
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/ldsAAAAAA-timeline-samsungau/playlist.m3u8
+#EXTINF:-1 group-title="04 其他-国际新闻纪录",NBC News Now [01]
+https://livehub-voidnet.onrender.com/cluster/streamcore/us/NBC_REDIS.m3u8
+#EXTINF:-1 group-title="04 其他-国际新闻纪录",NEWSMAX [01]
+https://nmx1ota.akamaized.net/hls/live/2107010/Live_1/3.m3u8
+#EXTINF:-1 group-title="04 其他-国际新闻纪录",NHK World [01]
+https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
+#EXTINF:-1 group-title="04 其他-国际新闻纪录",Newsy [01]
+https://547f72e6652371c3.mediapackage.us-east-1.amazonaws.com/out/v1/e3e6e29095844c4ba7d887f01e44a5ef/index_8.m3u8
+#EXTINF:-1 group-title="04 其他-国际新闻纪录",One American News [01]
+https://oneamericanews-roku-us.amagi.tv/playlistR1080p.m3u8
+#EXTINF:-1 group-title="04 其他-国际新闻纪录",RT Documentary [01]
+https://rt-rtd.rttv.com/live/rtdoc/playlist_4500Kb.m3u8
+#EXTINF:-1 group-title="04 其他-国际新闻纪录",RT News [01]
+https://rt-glb.rttv.com/dvr/rtnews/playlist_4500Kb.m3u8
+#EXTINF:-1 group-title="04 其他-国际新闻纪录",Reuters [01]
+https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/e7493ea5-5c1c-4d7a-a3f7-e95516048ad8/3.m3u8
+#EXTINF:-1 group-title="04 其他-国际新闻纪录",Sky News [01]
+https://d39chvnxm26pgp.cloudfront.net/v1/master/72588bff830dec7b26d7cbbf5f3c24928aec5c03/cc-sthen6ms4vxgv-stage/WNSFO/ABR.m3u8
+#EXTINF:-1 group-title="04 其他-国际新闻纪录",TRT World [01]
+https://tv-trtworld.medya.trt.com.tr/master_1080.m3u8
+#EXTINF:-1 group-title="04 其他-国际新闻纪录",TV BRICS Chinese [01]
+https://chibrics.mediacdn.ru/cdn/brics/chinese/playlist.m3u8
+#EXTINF:-1 group-title="04 其他-国际新闻纪录",TV Brics [01]
+https://chibrics.mediacdn.ru/cdn/brics/chinese/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="04 其他-国际新闻纪录",WION [01]
+https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
+#EXTINF:-1 group-title="04 其他-国际新闻纪录",Wild Earth [01]
+https://wildearth-plex.amagi.tv/masterR1080p.m3u8
+#EXTINF:-1 group-title="04 其他-体育",Redbull [01]
+http://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8
+#EXTINF:-1 group-title="04 其他-体育",Tennis Channel [01]
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischnlintl-lggb/playlist.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.coppa=0&ads.targetad=[TARGETAD_ALLOWED]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]
+#EXTINF:-1 group-title="04 其他-体育",Trace Sport Stars [01]
+https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="04 其他-体育",beIN SPORTS XTRA [01]
+https://d9ssxzmclhfo4.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t7en7ol3kq3sp/f881b29a-280a-4416-be20-40db0fcc0f07/3.m3u8
+#EXTINF:-1 group-title="05 影视轮播",东阳影视生活 [01]
+http://l.cztvcloud.com/channels/lantian/SXdongyang1/720p.m3u8
+#EXTINF:-1 group-title="05 影视轮播",南宁影视娱乐 [01]
+http://hls.nntv.cn/nnlive/YSYL_244.m3u8
+#EXTINF:-1 group-title="05 影视轮播",句容影院 [01]
+http://jrlive.jrntv.com/live/_definst_/yingshis/chunklist_w1994429382.m3u8?zjiangsd
+#EXTINF:-1 group-title="05 影视轮播",哈尔滨影视 [01]
+http://stream.hrbtv.net/yspd/sd/live.m3u8?zheild
+#EXTINF:-1 group-title="05 影视轮播",教科影院 [01]
+http://ali-xwl.cztv.com/live/channel041080Plxw.m3u8
+#EXTINF:-1 group-title="05 影视轮播",成龙系列 [01]
+https://mursor.ottiptv.cc/yy/1354888751
+#EXTINF:-1 group-title="05 影视轮播",精武英雄-李连杰 [01]
+https://mursor.ottiptv.cc/yy/1382736873
+#EXTINF:-1 group-title="05 影视轮播",李连杰功夫经典武侠 [01]
+https://mursor.ottiptv.cc/yy/74613175
+#EXTINF:-1 group-title="05 影视轮播",鹿鼎记-周星驰版 [01]
+https://mursor.ottiptv.cc/yy/1354658049
+#EXTINF:-1 group-title="05 影视轮播",致敬星爷致敬经典 [01]
+https://mursor.ottiptv.cc/yy/1354889048
+#EXTINF:-1 group-title="05 影视轮播",叶问1-4-甄子丹 [01]
+https://mursor.ottiptv.cc/yy/1382745176
+#EXTINF:-1 group-title="05 影视轮播",狂飙 [01]
+https://mursor.ottiptv.cc/yy/1382626335
+#EXTINF:-1 group-title="05 影视轮播",知否知否应是绿肥红瘦 [01]
+https://mursor.ottiptv.cc/yy/1354936134
+#EXTINF:-1 group-title="05 影视轮播",陈情令 [01]
+https://mursor.ottiptv.cc/yy/1382745121
+#EXTINF:-1 group-title="05 影视轮播",父母爱情 [01]
+https://mursor.ottiptv.cc/yy/1354926650
+#EXTINF:-1 group-title="05 影视轮播",大明王朝 [01]
+https://mursor.ottiptv.cc/yy/1382736879
+#EXTINF:-1 group-title="05 影视轮播",雍正王朝 [01]
+https://mursor.ottiptv.cc/yy/1356043620
+#EXTINF:-1 group-title="05 影视轮播",武林外传 [01]
+https://mursor.ottiptv.cc/yy/1355652820
+#EXTINF:-1 group-title="05 影视轮播",新三国~24h经典好剧 [01]
+https://mursor.ottiptv.cc/yy/1382701828
+#EXTINF:-1 group-title="05 影视轮播",三国演义94年经典版 [01]
+https://mursor.ottiptv.cc/yy/1354936241
+#EXTINF:-1 group-title="05 影视轮播",西游记后传 [01]
+https://mursor.ottiptv.cc/yy/1382736846
+#EXTINF:-1 group-title="05 影视轮播",仙剑奇侠传 [01]
+https://mursor.ottiptv.cc/yy/1382749903
+#EXTINF:-1 group-title="05 影视轮播",神雕侠侣 [01]
+https://mursor.ottiptv.cc/yy/1351762426
+#EXTINF:-1 group-title="05 影视轮播",倚天屠龙记 [01]
+https://mursor.ottiptv.cc/yy/33300793
+#EXTINF:-1 group-title="05 影视轮播",83射雕英雄传 [01]
+https://mursor.ottiptv.cc/yy/1354210357
+#EXTINF:-1 group-title="05 影视轮播",情满四合院 [01]
+https://mursor.ottiptv.cc/yy/1382736848
+#EXTINF:-1 group-title="05 影视轮播",寻秦记 [01]
+https://mursor.ottiptv.cc/yy/1382749900
+#EXTINF:-1 group-title="05 影视轮播",非常保镖-经典港剧 [01]
+https://mursor.ottiptv.cc/yy/1382736903
+#EXTINF:-1 group-title="05 影视轮播",林正英-经典电影 [01]
+https://mursor.ottiptv.cc/yy/34229877
+#EXTINF:-1 group-title="05 影视轮播",古惑仔 [01]
+https://mursor.ottiptv.cc/yy/1458015189
+#EXTINF:-1 group-title="05 影视轮播",憨豆先生 [01]
+https://mursor.ottiptv.cc/yy/1354936239
+#EXTINF:-1 group-title="05 影视轮播",经典抗战剧 [01]
+https://mursor.ottiptv.cc/yy/1354555195
+#EXTINF:-1 group-title="05 影视轮播",百家讲坛-红楼梦篇 [01]
+https://mursor.ottiptv.cc/yy/1382741639
+#EXTINF:-1 group-title="05 影视轮播",流金岁月-经典港剧 [01]
+https://mursor.ottiptv.cc/yy/1382736891
+#EXTINF:-1 group-title="05 影视轮播",高分经典动作片 [01]
+https://mursor.ottiptv.cc/yy/1382749944
+#EXTINF:-1 group-title="05 影视轮播",速度与激情系列 [01]
+https://mursor.ottiptv.cc/yy/1382736911
+#EXTINF:-1 group-title="05 影视轮播",夏洛特烦恼-喜剧 [01]
+https://mursor.ottiptv.cc/yy/1354936201
+#EXTINF:-1 group-title="05 影视轮播",侏罗纪世界-科幻大片 [01]
+https://mursor.ottiptv.cc/yy/1382736851
+#EXTINF:-1 group-title="05 影视轮播",阿凡达-史诗科幻 [01]
+https://mursor.ottiptv.cc/yy/1382735577
+#EXTINF:-1 group-title="05 影视轮播",碟中谍系列电影 [01]
+https://mursor.ottiptv.cc/yy/1382736836
+#EXTINF:-1 group-title="05 影视轮播",海王-院线大片 [01]
+https://mursor.ottiptv.cc/yy/1354936142
+#EXTINF:-1 group-title="05 影视轮播",银河护卫队 [01]
+https://mursor.ottiptv.cc/yy/1382736815
+#EXTINF:-1 group-title="05 影视轮播",黑衣人1、2-动作喜剧 [01]
+https://mursor.ottiptv.cc/yy/1354930936
+#EXTINF:-1 group-title="05 影视轮播",小鬼当家-国外经典 [01]
+https://mursor.ottiptv.cc/yy/1354658064
+#EXTINF:-1 group-title="05 影视轮播",珍珠港-电影 [01]
+https://mursor.ottiptv.cc/yy/1354936234
+#EXTINF:-1 group-title="05 影视轮播",我和僵尸有个约会 [01]
+https://mursor.ottiptv.cc/yy/1354143966
+#EXTINF:-1 group-title="05 影视轮播",天龙八部-金庸经典 [01]
+https://mursor.ottiptv.cc/yy/1356043609
+#EXTINF:-1 group-title="05 影视轮播",24小时我爱我家-喜剧 [01]
+https://mursor.ottiptv.cc/yy/1356212303
+#EXTINF:-1 group-title="05 影视轮播",赌神-港片喜剧 [01]
+https://mursor.ottiptv.cc/yy/1355112116
+#EXTINF:-1 group-title="05 影视轮播",风筝-高分悬疑剧 [01]
+https://mursor.ottiptv.cc/yy/1354931585
+#EXTINF:-1 group-title="05 影视轮播",黄大妮-电视剧 [01]
+https://mursor.ottiptv.cc/yy/1354930904
+#EXTINF:-1 group-title="05 影视轮播",警犬巴打-港剧 [01]
+https://mursor.ottiptv.cc/yy/1354932397
+#EXTINF:-1 group-title="05 影视轮播",缺宅男女-港剧 [01]
+https://mursor.ottiptv.cc/yy/1382745088
+#EXTINF:-1 group-title="05 影视轮播",金玉满堂-港剧 [01]
+https://mursor.ottiptv.cc/yy/1382736881
+#EXTINF:-1 group-title="05 影视轮播",迷网-警匪悬疑港剧 [01]
+https://mursor.ottiptv.cc/yy/1354888747
+#EXTINF:-1 group-title="05 影视轮播",大进军-红色电影 [01]
+https://mursor.ottiptv.cc/yy/1382745083
+#EXTINF:-1 group-title="05 影视轮播",百团大战-电影 [01]
+https://mursor.ottiptv.cc/yy/1382736871
+#EXTINF:-1 group-title="05 影视轮播",洪金宝福星系列 [01]
+https://mursor.ottiptv.cc/yy/1354924839
+#EXTINF:-1 group-title="05 影视轮播",国产大片电影 [01]
+https://mursor.ottiptv.cc/yy/1354926655
+#EXTINF:-1 group-title="05 影视轮播",经典鬼片合集 [01]
+https://mursor.ottiptv.cc/yy/29460894
+#EXTINF:-1 group-title="05 影视轮播",破案港剧 [01]
+https://mursor.ottiptv.cc/yy/1350670730
+#EXTINF:-1 group-title="05 影视轮播",经典港片枪战片 [01]
+https://mursor.ottiptv.cc/yy/1414765799
+#EXTINF:-1 group-title="05 影视轮播",地下交通站-喜剧 [01]
+https://mursor.ottiptv.cc/yy/1353428972
+#EXTINF:-1 group-title="05 影视轮播",三国演义1994收藏版 [01]
+https://mursor.ottiptv.cc/yy/1354930932
+#EXTINF:-1 group-title="05 影视轮播",易中天品三国 [01]
+https://mursor.ottiptv.cc/yy/1354931498
+#EXTINF:-1 group-title="05 影视轮播",狂飙(备用房) [01]
+https://mursor.ottiptv.cc/yy/1354806550
+#EXTINF:-1 group-title="05 影视轮播",孙红雷-二炮手 [01]
+https://mursor.ottiptv.cc/yy/1354930964
+#EXTINF:-1 group-title="05 影视轮播",震撼国内功夫大片 [01]
+https://mursor.ottiptv.cc/yy/1382736902
+#EXTINF:-1 group-title="05 影视轮播",香港院线大片 [01]
+https://mursor.ottiptv.cc/yy/1354936242
+#EXTINF:-1 group-title="05 影视轮播",金牌喜剧班 [01]
+https://mursor.ottiptv.cc/yy/1354889009
+#EXTINF:-1 group-title="05 影视轮播",高分港剧合集 [01]
+https://mursor.ottiptv.cc/yy/1382735542
+#EXTINF:-1 group-title="05 影视轮播",林正英经典僵尸片 [01]
+https://mursor.ottiptv.cc/yy/1454088622
+#EXTINF:-1 group-title="05 影视轮播",林正英经典僵尸片 [02]
+https://mursor.ottiptv.cc/huya/30631704
+#EXTINF:-1 group-title="05 影视轮播",林正英经典僵尸片 [03]
+https://mursor.ottiptv.cc/huya/21059619
+#EXTINF:-1 group-title="05 影视轮播",林正英经典僵尸片 [04]
+https://mursor.ottiptv.cc/yy/1351505899
+#EXTINF:-1 group-title="05 影视轮播",周星驰喜剧武侠合集 [01]
+https://mursor.ottiptv.cc/yy/29945997
+#EXTINF:-1 group-title="05 影视轮播",西游记后传蓝光 [01]
+https://mursor.ottiptv.cc/yy/1353392400
+#EXTINF:-1 group-title="05 影视轮播",经典大片合集 [01]
+https://mursor.ottiptv.cc/yy/1382749895
+#EXTINF:-1 group-title="05 影视轮播",虎牙影院 [01]
+https://mursor.ottiptv.cc/huya/11601968
+#EXTINF:-1 group-title="05 影视轮播",周星星-喜剧之王 [01]
+https://mursor.ottiptv.cc/huya/30631741
+#EXTINF:-1 group-title="05 影视轮播",伪装者(谍战经典) [01]
+https://mursor.ottiptv.cc/yy/1354936244
+#EXTINF:-1 group-title="05 影视轮播",伪装者(备用房) [01]
+https://mursor.ottiptv.cc/yy/1382851593
+#EXTINF:-1 group-title="05 影视轮播",白鹿原-经典战争剧 [01]
+https://mursor.ottiptv.cc/yy/1354931488
+#EXTINF:-1 group-title="05 影视轮播",烽火巾帼-谍战剧 [01]
+https://mursor.ottiptv.cc/yy/1354930984
+#EXTINF:-1 group-title="05 影视轮播",孙红雷-古天乐犯罪片 [01]
+https://mursor.ottiptv.cc/yy/1382735552
+#EXTINF:-1 group-title="05 影视轮播",大江大河2-高分剧 [01]
+https://mursor.ottiptv.cc/yy/1382736797
+#EXTINF:-1 group-title="05 影视轮播",都挺好-电视剧 [01]
+https://mursor.ottiptv.cc/yy/1382736892
+#EXTINF:-1 group-title="05 影视轮播",老酒馆-电视剧 [01]
+https://mursor.ottiptv.cc/yy/1382736872
+#EXTINF:-1 group-title="05 影视轮播",河神-悬疑剧 [01]
+https://mursor.ottiptv.cc/yy/1353413683
